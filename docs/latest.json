@@ -1,28 +1,27 @@
 {
   "source_label": "CelesTrak SOCRATES Plus (real conjunction data)",
-  "generated_at": "2026-12-18T04:57:02+00:00",
+  "generated_at": "2026-12-18T17:37:00+00:00",
   "conjunctions_flagged": 30,
   "events": [
     {
-      "object_a": "ASAP-S [-]",
-      "object_b": "STARLINK-31493 [+]",
-      "norad_a": "38013",
-      "norad_b": "59329",
-      "time_utc": "2026-12-17 14:08:24.691",
-      "miss_distance_km": 0.014,
-      "relative_speed_km_s": 11.556,
-      "probability_of_collision": 0.3434,
+      "object_a": "STARLINK-37330 [+]",
+      "object_b": "STARLINK-5028 [+]",
+      "norad_a": "100498",
+      "norad_b": "53886",
+      "time_utc": "2026-12-20 00:38:50.809",
+      "miss_distance_km": 0.065,
+      "relative_speed_km_s": 7.736,
+      "probability_of_collision": 0.08082,
       "pc_provenance": "socrates_real",
-      "priority_score": 99.0,
+      "priority_score": 86.9,
       "priority_tier": "HIGH",
       "score_breakdown": {
         "pc_score": 100.0,
-        "urgency_score": 100.0,
-        "freshness_score": 93.5
+        "urgency_score": 62.1,
+        "freshness_score": 75.8
       },
       "score_reasons": [
-        "Collision probability (3.43e-01) is in the high-concern range",
-        "Closest approach is soon (0.0h away)"
+        "Collision probability (8.08e-02) is in the high-concern range"
       ],
       "trend": {
         "direction": "insufficient_data",
@@ -31,14 +30,325 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "ASAP-S [-] vs STARLINK-31493 [+]: probability of collision 3.43e-01, priority HIGH (score 99.0/100).",
-        "why_it_matters": "Collision probability (3.43e-01) is in the high-concern range; Closest approach is soon (0.0h away)",
+        "summary": "STARLINK-37330 [+] vs STARLINK-5028 [+]: probability of collision 8.08e-02, priority HIGH (score 86.9/100).",
+        "why_it_matters": "Collision probability (8.08e-02) is in the high-concern range",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (3.43e-01) is in the high-concern range",
-          "Closest approach is soon (0.0h away)",
+          "Collision probability (8.08e-02) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-11171 [+]",
+      "object_b": "ISS OBJECT YM [+]",
+      "norad_a": "60069",
+      "norad_b": "69796",
+      "time_utc": "2026-12-20 08:35:17.407",
+      "miss_distance_km": 0.027,
+      "relative_speed_km_s": 11.284,
+      "probability_of_collision": 0.1185,
+      "pc_provenance": "socrates_real",
+      "priority_score": 82.7,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 50.0,
+        "freshness_score": 67.7
+      },
+      "score_reasons": [
+        "Collision probability (1.18e-01) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-11171 [+] vs ISS OBJECT YM [+]: probability of collision 1.18e-01, priority HIGH (score 82.7/100).",
+        "why_it_matters": "Collision probability (1.18e-01) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.18e-01) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-38226 [+]",
+      "object_b": "STARLINK-4416 [+]",
+      "norad_a": "100217",
+      "norad_b": "53212",
+      "time_utc": "2026-12-20 14:35:57.076",
+      "miss_distance_km": 0.047,
+      "relative_speed_km_s": 0.651,
+      "probability_of_collision": 0.153,
+      "pc_provenance": "socrates_real",
+      "priority_score": 80.2,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 40.9,
+        "freshness_score": 66.4
+      },
+      "score_reasons": [
+        "Collision probability (1.53e-01) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38226 [+] vs STARLINK-4416 [+]: probability of collision 1.53e-01, priority HIGH (score 80.2/100).",
+        "why_it_matters": "Collision probability (1.53e-01) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.53e-01) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "ICEYE-X7 [+]",
+      "object_b": "STARLINK-34232 [+]",
+      "norad_a": "46496",
+      "norad_b": "65019",
+      "time_utc": "2026-12-20 15:42:52.168",
+      "miss_distance_km": 0.019,
+      "relative_speed_km_s": 9.806,
+      "probability_of_collision": 0.2162,
+      "pc_provenance": "socrates_real",
+      "priority_score": 79.4,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 39.2,
+        "freshness_score": 63.7
+      },
+      "score_reasons": [
+        "Collision probability (2.16e-01) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "ICEYE-X7 [+] vs STARLINK-34232 [+]: probability of collision 2.16e-01, priority HIGH (score 79.4/100).",
+        "why_it_matters": "Collision probability (2.16e-01) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (2.16e-01) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "UHETSAT [+]",
+      "object_b": "STARLINK-35823 [+]",
+      "norad_a": "58466",
+      "norad_b": "66360",
+      "time_utc": "2026-12-20 20:09:20.649",
+      "miss_distance_km": 0.032,
+      "relative_speed_km_s": 10.638,
+      "probability_of_collision": 0.08661,
+      "pc_provenance": "socrates_real",
+      "priority_score": 76.8,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 32.5,
+        "freshness_score": 57.8
+      },
+      "score_reasons": [
+        "Collision probability (8.66e-02) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "UHETSAT [+] vs STARLINK-35823 [+]: probability of collision 8.66e-02, priority HIGH (score 76.8/100).",
+        "why_it_matters": "Collision probability (8.66e-02) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (8.66e-02) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-38141 [+]",
+      "object_b": "STARLINK-37249 [+]",
+      "norad_a": "100188",
+      "norad_b": "68625",
+      "time_utc": "2026-12-21 03:18:10.719",
+      "miss_distance_km": 0.075,
+      "relative_speed_km_s": 0.632,
+      "probability_of_collision": 0.06902,
+      "pc_provenance": "socrates_real",
+      "priority_score": 72.9,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 21.7,
+        "freshness_score": 50.1
+      },
+      "score_reasons": [
+        "Collision probability (6.90e-02) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38141 [+] vs STARLINK-37249 [+]: probability of collision 6.90e-02, priority HIGH (score 72.9/100).",
+        "why_it_matters": "Collision probability (6.90e-02) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (6.90e-02) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-37709 [+]",
+      "object_b": "STARLINK-5052 [+]",
+      "norad_a": "100490",
+      "norad_b": "53893",
+      "time_utc": "2026-12-21 17:37:07.947",
+      "miss_distance_km": 0.056,
+      "relative_speed_km_s": 7.691,
+      "probability_of_collision": 0.1067,
+      "pc_provenance": "socrates_real",
+      "priority_score": 67.0,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 47.0
+      },
+      "score_reasons": [
+        "Collision probability (1.07e-01) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-37709 [+] vs STARLINK-5052 [+]: probability of collision 1.07e-01, priority HIGH (score 67.0/100).",
+        "why_it_matters": "Collision probability (1.07e-01) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.07e-01) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-38307 [+]",
+      "object_b": "STARLINK-4569 [+]",
+      "norad_a": "100377",
+      "norad_b": "53687",
+      "time_utc": "2026-12-21 18:22:47.532",
+      "miss_distance_km": 0.046,
+      "relative_speed_km_s": 2.918,
+      "probability_of_collision": 0.1542,
+      "pc_provenance": "socrates_real",
+      "priority_score": 66.6,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 44.1
+      },
+      "score_reasons": [
+        "Collision probability (1.54e-01) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38307 [+] vs STARLINK-4569 [+]: probability of collision 1.54e-01, priority HIGH (score 66.6/100).",
+        "why_it_matters": "Collision probability (1.54e-01) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.54e-01) is in the high-concern range",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-37480 [+]",
+      "object_b": "STARLINK-3195 [+]",
+      "norad_a": "100287",
+      "norad_b": "49762",
+      "time_utc": "2026-12-22 03:21:58.619",
+      "miss_distance_km": 0.038,
+      "relative_speed_km_s": 7.147,
+      "probability_of_collision": 0.2003,
+      "pc_provenance": "socrates_real",
+      "priority_score": 66.0,
+      "priority_tier": "HIGH",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 39.9
+      },
+      "score_reasons": [
+        "Collision probability (2.00e-01) is in the high-concern range"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-37480 [+] vs STARLINK-3195 [+]: probability of collision 2.00e-01, priority HIGH (score 66.0/100).",
+        "why_it_matters": "Collision probability (2.00e-01) is in the high-concern range",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (2.00e-01) is in the high-concern range",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
         "source": "rule_based_fallback"
@@ -46,64 +356,23 @@
     },
     {
       "object_a": "STARLINK-37981 [+]",
-      "object_b": "STARLINK-35627 [+]",
+      "object_b": "STARLINK-31518 [+]",
       "norad_a": "100282",
-      "norad_b": "66172",
-      "time_utc": "2026-12-17 13:27:22.769",
-      "miss_distance_km": 0.055,
-      "relative_speed_km_s": 2.28,
-      "probability_of_collision": 0.1162,
+      "norad_b": "59219",
+      "time_utc": "2026-12-21 22:19:06.021",
+      "miss_distance_km": 0.062,
+      "relative_speed_km_s": 6.858,
+      "probability_of_collision": 0.08951,
       "pc_provenance": "socrates_real",
-      "priority_score": 98.6,
+      "priority_score": 66.0,
       "priority_tier": "HIGH",
       "score_breakdown": {
         "pc_score": 100.0,
-        "urgency_score": 100.0,
-        "freshness_score": 90.9
+        "urgency_score": 0.0,
+        "freshness_score": 39.8
       },
       "score_reasons": [
-        "Collision probability (1.16e-01) is in the high-concern range",
-        "Closest approach is soon (0.0h away)"
-      ],
-      "trend": {
-        "direction": "stable",
-        "pc_change_ratio": 1.0,
-        "miss_distance_change_km": 0.0,
-        "observations": 3
-      },
-      "analysis": {
-        "summary": "STARLINK-37981 [+] vs STARLINK-35627 [+]: probability of collision 1.16e-01, priority HIGH (score 98.6/100).",
-        "why_it_matters": "Collision probability (1.16e-01) is in the high-concern range; Closest approach is soon (0.0h away)",
-        "trend_explanation": "Probability of collision has stayed roughly stable across 3 observations.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "moderate",
-        "limitations": [
-          "Collision probability (1.16e-01) is in the high-concern range",
-          "Closest approach is soon (0.0h away)"
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "FENGYUN 1C DEB [-]",
-      "object_b": "NINGXIA-1 5 [+]",
-      "norad_a": "31294",
-      "norad_b": "44783",
-      "time_utc": "2026-12-18 04:46:18.456",
-      "miss_distance_km": 0.006,
-      "relative_speed_km_s": 11.51,
-      "probability_of_collision": 0.06856,
-      "pc_provenance": "socrates_real",
-      "priority_score": 96.8,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 100.0,
-        "freshness_score": 78.5
-      },
-      "score_reasons": [
-        "Collision probability (6.86e-02) is in the high-concern range",
-        "Closest approach is soon (0.0h away)"
+        "Collision probability (8.95e-02) is in the high-concern range"
       ],
       "trend": {
         "direction": "insufficient_data",
@@ -112,273 +381,37 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "FENGYUN 1C DEB [-] vs NINGXIA-1 5 [+]: probability of collision 6.86e-02, priority HIGH (score 96.8/100).",
-        "why_it_matters": "Collision probability (6.86e-02) is in the high-concern range; Closest approach is soon (0.0h away)",
+        "summary": "STARLINK-37981 [+] vs STARLINK-31518 [+]: probability of collision 8.95e-02, priority HIGH (score 66.0/100).",
+        "why_it_matters": "Collision probability (8.95e-02) is in the high-concern range",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (6.86e-02) is in the high-concern range",
-          "Closest approach is soon (0.0h away)",
+          "Collision probability (8.95e-02) is in the high-concern range",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
         "source": "rule_based_fallback"
       }
     },
     {
-      "object_a": "RASSVET-3 28 [+]",
-      "object_b": "STARLINK-2112 [+]",
-      "norad_a": "100094",
-      "norad_b": "47391",
-      "time_utc": "2026-12-18 09:28:17.778",
-      "miss_distance_km": 0.023,
-      "relative_speed_km_s": 12.012,
-      "probability_of_collision": 0.1401,
-      "pc_provenance": "socrates_real",
-      "priority_score": 96.5,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 100.0,
-        "freshness_score": 76.4
-      },
-      "score_reasons": [
-        "Collision probability (1.40e-01) is in the high-concern range",
-        "Closest approach is soon (4.5h away)"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "RASSVET-3 28 [+] vs STARLINK-2112 [+]: probability of collision 1.40e-01, priority HIGH (score 96.5/100).",
-        "why_it_matters": "Collision probability (1.40e-01) is in the high-concern range; Closest approach is soon (4.5h away)",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (1.40e-01) is in the high-concern range",
-          "Closest approach is soon (4.5h away)",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37845 [+]",
-      "object_b": "STARLINK-30617 [+]",
-      "norad_a": "100030",
-      "norad_b": "58104",
-      "time_utc": "2026-12-18 17:51:58.131",
-      "miss_distance_km": 0.069,
-      "relative_speed_km_s": 2.078,
-      "probability_of_collision": 0.08028,
-      "pc_provenance": "socrates_real",
-      "priority_score": 93.7,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 89.5,
-        "freshness_score": 75.1
-      },
-      "score_reasons": [
-        "Collision probability (8.03e-02) is in the high-concern range",
-        "Closest approach is soon (12.9h away)"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-37845 [+] vs STARLINK-30617 [+]: probability of collision 8.03e-02, priority HIGH (score 93.7/100).",
-        "why_it_matters": "Collision probability (8.03e-02) is in the high-concern range; Closest approach is soon (12.9h away)",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (8.03e-02) is in the high-concern range",
-          "Closest approach is soon (12.9h away)",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-38000 [+]",
-      "object_b": "STARLINK-31269 [+]",
-      "norad_a": "100428",
-      "norad_b": "58844",
-      "time_utc": "2026-12-19 12:50:20.118",
-      "miss_distance_km": 0.02,
-      "relative_speed_km_s": 12.061,
-      "probability_of_collision": 0.4693,
-      "pc_provenance": "socrates_real",
-      "priority_score": 84.2,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 60.8,
-        "freshness_score": 60.3
-      },
-      "score_reasons": [
-        "Collision probability (4.69e-01) is in the high-concern range"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-38000 [+] vs STARLINK-31269 [+]: probability of collision 4.69e-01, priority HIGH (score 84.2/100).",
-        "why_it_matters": "Collision probability (4.69e-01) is in the high-concern range",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (4.69e-01) is in the high-concern range",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37793 [+]",
-      "object_b": "STARLINK-35491 [+]",
-      "norad_a": "100286",
-      "norad_b": "66113",
-      "time_utc": "2026-12-19 11:31:31.158",
-      "miss_distance_km": 0.036,
-      "relative_speed_km_s": 2.125,
-      "probability_of_collision": 0.22,
-      "pc_provenance": "socrates_real",
-      "priority_score": 84.0,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 62.8,
-        "freshness_score": 55.6
-      },
-      "score_reasons": [
-        "Collision probability (2.20e-01) is in the high-concern range"
-      ],
-      "trend": {
-        "direction": "stable",
-        "pc_change_ratio": 1.0,
-        "miss_distance_change_km": 0.0,
-        "observations": 3
-      },
-      "analysis": {
-        "summary": "STARLINK-37793 [+] vs STARLINK-35491 [+]: probability of collision 2.20e-01, priority HIGH (score 84.0/100).",
-        "why_it_matters": "Collision probability (2.20e-01) is in the high-concern range",
-        "trend_explanation": "Probability of collision has stayed roughly stable across 3 observations.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "moderate",
-        "limitations": [
-          "Collision probability (2.20e-01) is in the high-concern range"
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37697 [+]",
-      "object_b": "STARLINK-4474 [+]",
-      "norad_a": "100272",
-      "norad_b": "53547",
-      "time_utc": "2026-12-19 16:29:08.963",
-      "miss_distance_km": 0.069,
-      "relative_speed_km_s": 0.423,
-      "probability_of_collision": 0.08036,
-      "pc_provenance": "socrates_real",
-      "priority_score": 82.2,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 55.2,
-        "freshness_score": 55.6
-      },
-      "score_reasons": [
-        "Collision probability (8.04e-02) is in the high-concern range"
-      ],
-      "trend": {
-        "direction": "stable",
-        "pc_change_ratio": 1.0,
-        "miss_distance_change_km": 0.0,
-        "observations": 3
-      },
-      "analysis": {
-        "summary": "STARLINK-37697 [+] vs STARLINK-4474 [+]: probability of collision 8.04e-02, priority HIGH (score 82.2/100).",
-        "why_it_matters": "Collision probability (8.04e-02) is in the high-concern range",
-        "trend_explanation": "Probability of collision has stayed roughly stable across 3 observations.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "moderate",
-        "limitations": [
-          "Collision probability (8.04e-02) is in the high-concern range"
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37967 [+]",
-      "object_b": "STARLINK-35965 [+]",
-      "norad_a": "100479",
-      "norad_b": "66631",
-      "time_utc": "2026-12-19 17:32:31.893",
-      "miss_distance_km": 0.03,
-      "relative_speed_km_s": 6.848,
-      "probability_of_collision": 0.2783,
-      "pc_provenance": "socrates_real",
-      "priority_score": 81.5,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 53.6,
-        "freshness_score": 53.9
-      },
-      "score_reasons": [
-        "Collision probability (2.78e-01) is in the high-concern range"
-      ],
-      "trend": {
-        "direction": "stable",
-        "pc_change_ratio": 1.03,
-        "miss_distance_change_km": -0.001,
-        "observations": 3
-      },
-      "analysis": {
-        "summary": "STARLINK-37967 [+] vs STARLINK-35965 [+]: probability of collision 2.78e-01, priority HIGH (score 81.5/100).",
-        "why_it_matters": "Collision probability (2.78e-01) is in the high-concern range",
-        "trend_explanation": "Probability of collision has stayed roughly stable across 3 observations.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "moderate",
-        "limitations": [
-          "Collision probability (2.78e-01) is in the high-concern range"
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-38197 [+]",
-      "object_b": "STARLINK-36350 [+]",
-      "norad_a": "100171",
-      "norad_b": "67572",
-      "time_utc": "2026-12-19 23:07:41.078",
-      "miss_distance_km": 0.038,
+      "object_a": "STARLINK-38081 [+]",
+      "object_b": "STARLINK-4413 [+]",
+      "norad_a": "100153",
+      "norad_b": "53207",
+      "time_utc": "2026-12-21 19:20:44.819",
+      "miss_distance_km": 0.029,
       "relative_speed_km_s": 2.928,
-      "probability_of_collision": 0.2062,
+      "probability_of_collision": 0.3064,
       "pc_provenance": "socrates_real",
-      "priority_score": 80.5,
+      "priority_score": 65.7,
       "priority_tier": "HIGH",
       "score_breakdown": {
         "pc_score": 100.0,
-        "urgency_score": 45.2,
-        "freshness_score": 61.5
+        "urgency_score": 0.0,
+        "freshness_score": 38.1
       },
       "score_reasons": [
-        "Collision probability (2.06e-01) is in the high-concern range"
+        "Collision probability (3.06e-01) is in the high-concern range"
       ],
       "trend": {
         "direction": "insufficient_data",
@@ -387,75 +420,37 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-38197 [+] vs STARLINK-36350 [+]: probability of collision 2.06e-01, priority HIGH (score 80.5/100).",
-        "why_it_matters": "Collision probability (2.06e-01) is in the high-concern range",
+        "summary": "STARLINK-38081 [+] vs STARLINK-4413 [+]: probability of collision 3.06e-01, priority HIGH (score 65.7/100).",
+        "why_it_matters": "Collision probability (3.06e-01) is in the high-concern range",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (2.06e-01) is in the high-concern range",
+          "Collision probability (3.06e-01) is in the high-concern range",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
         "source": "rule_based_fallback"
       }
     },
     {
-      "object_a": "STARLINK-37967 [+]",
-      "object_b": "STARLINK-32323 [+]",
-      "norad_a": "100479",
-      "norad_b": "61677",
-      "time_utc": "2026-12-19 22:56:35.318",
-      "miss_distance_km": 0.04,
-      "relative_speed_km_s": 2.12,
-      "probability_of_collision": 0.1926,
+      "object_a": "STARLINK-38195 [+]",
+      "object_b": "STARLINK-38281 [+]",
+      "norad_a": "100196",
+      "norad_b": "100322",
+      "time_utc": "2026-12-21 23:35:18.892",
+      "miss_distance_km": 0.059,
+      "relative_speed_km_s": 2.931,
+      "probability_of_collision": 0.1038,
       "pc_provenance": "socrates_real",
-      "priority_score": 78.9,
+      "priority_score": 65.4,
       "priority_tier": "HIGH",
       "score_breakdown": {
         "pc_score": 100.0,
-        "urgency_score": 45.5,
-        "freshness_score": 50.1
+        "urgency_score": 0.0,
+        "freshness_score": 35.9
       },
       "score_reasons": [
-        "Collision probability (1.93e-01) is in the high-concern range"
-      ],
-      "trend": {
-        "direction": "stable",
-        "pc_change_ratio": 1.0,
-        "miss_distance_change_km": 0.0,
-        "observations": 3
-      },
-      "analysis": {
-        "summary": "STARLINK-37967 [+] vs STARLINK-32323 [+]: probability of collision 1.93e-01, priority HIGH (score 78.9/100).",
-        "why_it_matters": "Collision probability (1.93e-01) is in the high-concern range",
-        "trend_explanation": "Probability of collision has stayed roughly stable across 3 observations.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "moderate",
-        "limitations": [
-          "Collision probability (1.93e-01) is in the high-concern range"
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37330 [+]",
-      "object_b": "STARLINK-3912 [+]",
-      "norad_a": "100498",
-      "norad_b": "52502",
-      "time_utc": "2026-12-20 03:52:47.062",
-      "miss_distance_km": 0.04,
-      "relative_speed_km_s": 0.489,
-      "probability_of_collision": 0.192,
-      "pc_provenance": "socrates_real",
-      "priority_score": 76.1,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 38.0,
-        "freshness_score": 44.2
-      },
-      "score_reasons": [
-        "Collision probability (1.92e-01) is in the high-concern range"
+        "Collision probability (1.04e-01) is in the high-concern range"
       ],
       "trend": {
         "direction": "insufficient_data",
@@ -464,75 +459,119 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-37330 [+] vs STARLINK-3912 [+]: probability of collision 1.92e-01, priority HIGH (score 76.1/100).",
-        "why_it_matters": "Collision probability (1.92e-01) is in the high-concern range",
+        "summary": "STARLINK-38195 [+] vs STARLINK-38281 [+]: probability of collision 1.04e-01, priority HIGH (score 65.4/100).",
+        "why_it_matters": "Collision probability (1.04e-01) is in the high-concern range",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (1.92e-01) is in the high-concern range",
+          "Collision probability (1.04e-01) is in the high-concern range",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
         "source": "rule_based_fallback"
       }
     },
     {
-      "object_a": "STARLINK-37807 [+]",
-      "object_b": "STARLINK-4255 [+]",
-      "norad_a": "100046",
-      "norad_b": "53003",
-      "time_utc": "2026-12-20 08:24:47.247",
-      "miss_distance_km": 0.059,
-      "relative_speed_km_s": 7.406,
-      "probability_of_collision": 0.09805,
+      "object_a": "STARLINK-38164 [+]",
+      "object_b": "STARLINK-4370 [+]",
+      "norad_a": "100224",
+      "norad_b": "53231",
+      "time_utc": "2026-12-22 07:11:14.164",
+      "miss_distance_km": 0.011,
+      "relative_speed_km_s": 0.641,
+      "probability_of_collision": 1.0,
       "pc_provenance": "socrates_real",
-      "priority_score": 74.6,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 31.1,
-        "freshness_score": 45.8
-      },
-      "score_reasons": [
-        "Collision probability (9.80e-02) is in the high-concern range"
-      ],
-      "trend": {
-        "direction": "stable",
-        "pc_change_ratio": 1.0,
-        "miss_distance_change_km": 0.0,
-        "observations": 3
-      },
-      "analysis": {
-        "summary": "STARLINK-37807 [+] vs STARLINK-4255 [+]: probability of collision 9.80e-02, priority HIGH (score 74.6/100).",
-        "why_it_matters": "Collision probability (9.80e-02) is in the high-concern range",
-        "trend_explanation": "Probability of collision has stayed roughly stable across 3 observations.",
-        "suggested_next_step": "Recommend an active maneuver evaluation and re-screen against fresher tracking data.",
-        "confidence": "moderate",
-        "limitations": [
-          "Collision probability (9.80e-02) is in the high-concern range"
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-38119 [+]",
-      "object_b": "STARLINK-38504 [+]",
-      "norad_a": "100009",
-      "norad_b": "101200",
-      "time_utc": "2026-12-21 17:27:15.516",
-      "miss_distance_km": 0.059,
-      "relative_speed_km_s": 12.384,
-      "probability_of_collision": 0.07511,
-      "pc_provenance": "socrates_real",
-      "priority_score": 64.1,
+      "priority_score": 64.6,
       "priority_tier": "MEDIUM",
       "score_breakdown": {
         "pc_score": 100.0,
         "urgency_score": 0.0,
-        "freshness_score": 27.5
+        "freshness_score": 30.5
       },
       "score_reasons": [
-        "Collision probability (7.51e-02) is in the high-concern range",
+        "Collision probability (1.00e+00) is in the high-concern range",
+        "Underlying tracking data is 5.2 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38164 [+] vs STARLINK-4370 [+]: probability of collision 1.00e+00, priority MEDIUM (score 64.6/100).",
+        "why_it_matters": "Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 5.2 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.00e+00) is in the high-concern range",
+          "Underlying tracking data is 5.2 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-2585 [+]",
+      "object_b": "STARLINK-3349 [P]",
+      "norad_a": "48382",
+      "norad_b": "50813",
+      "time_utc": "2026-12-22 06:04:39.441",
+      "miss_distance_km": 0.056,
+      "relative_speed_km_s": 9.941,
+      "probability_of_collision": 0.09853,
+      "pc_provenance": "socrates_real",
+      "priority_score": 64.5,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 29.8
+      },
+      "score_reasons": [
+        "Collision probability (9.85e-02) is in the high-concern range",
+        "Underlying tracking data is 5.2 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-2585 [+] vs STARLINK-3349 [P]: probability of collision 9.85e-02, priority MEDIUM (score 64.5/100).",
+        "why_it_matters": "Collision probability (9.85e-02) is in the high-concern range; Underlying tracking data is 5.2 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (9.85e-02) is in the high-concern range",
+          "Underlying tracking data is 5.2 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-36282 [+]",
+      "object_b": "STARLINK-5468 [+]",
+      "norad_a": "100473",
+      "norad_b": "54777",
+      "time_utc": "2026-12-22 19:29:40.445",
+      "miss_distance_km": 0.068,
+      "relative_speed_km_s": 0.408,
+      "probability_of_collision": 0.08169,
+      "pc_provenance": "socrates_real",
+      "priority_score": 64.3,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 28.5
+      },
+      "score_reasons": [
+        "Collision probability (8.17e-02) is in the high-concern range",
         "Underlying tracking data is 5.3 days old \u2014 treat as less certain"
       ],
       "trend": {
@@ -542,13 +581,13 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-38119 [+] vs STARLINK-38504 [+]: probability of collision 7.51e-02, priority MEDIUM (score 64.1/100).",
-        "why_it_matters": "Collision probability (7.51e-02) is in the high-concern range; Underlying tracking data is 5.3 days old \u2014 treat as less certain",
+        "summary": "STARLINK-36282 [+] vs STARLINK-5468 [+]: probability of collision 8.17e-02, priority MEDIUM (score 64.3/100).",
+        "why_it_matters": "Collision probability (8.17e-02) is in the high-concern range; Underlying tracking data is 5.3 days old \u2014 treat as less certain",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (7.51e-02) is in the high-concern range",
+          "Collision probability (8.17e-02) is in the high-concern range",
           "Underlying tracking data is 5.3 days old \u2014 treat as less certain",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
@@ -556,65 +595,24 @@
       }
     },
     {
-      "object_a": "STARLINK-38168 [+]",
-      "object_b": "ELECTRON KICK STAGE R/B [-]",
-      "norad_a": "100251",
-      "norad_b": "62407",
-      "time_utc": "2026-12-21 22:15:12.151",
-      "miss_distance_km": 0.035,
-      "relative_speed_km_s": 8.579,
-      "probability_of_collision": 0.08206,
+      "object_a": "STARLINK-38013 [+]",
+      "object_b": "STARLINK-34911 [+]",
+      "norad_a": "100430",
+      "norad_b": "65325",
+      "time_utc": "2026-12-22 19:39:52.560",
+      "miss_distance_km": 0.064,
+      "relative_speed_km_s": 7.305,
+      "probability_of_collision": 0.08327,
       "pc_provenance": "socrates_real",
-      "priority_score": 63.9,
+      "priority_score": 63.8,
       "priority_tier": "MEDIUM",
       "score_breakdown": {
         "pc_score": 100.0,
         "urgency_score": 0.0,
-        "freshness_score": 26.2
+        "freshness_score": 25.3
       },
       "score_reasons": [
-        "Collision probability (8.21e-02) is in the high-concern range",
-        "Underlying tracking data is 5.4 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-38168 [+] vs ELECTRON KICK STAGE R/B [-]: probability of collision 8.21e-02, priority MEDIUM (score 63.9/100).",
-        "why_it_matters": "Collision probability (8.21e-02) is in the high-concern range; Underlying tracking data is 5.4 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (8.21e-02) is in the high-concern range",
-          "Underlying tracking data is 5.4 days old \u2014 treat as less certain",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37844 [+]",
-      "object_b": "STARLINK-34462 [+]",
-      "norad_a": "100028",
-      "norad_b": "64493",
-      "time_utc": "2026-12-21 14:57:05.581",
-      "miss_distance_km": 0.012,
-      "relative_speed_km_s": 7.174,
-      "probability_of_collision": 1.0,
-      "pc_provenance": "socrates_real",
-      "priority_score": 63.7,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 24.6
-      },
-      "score_reasons": [
-        "Collision probability (1.00e+00) is in the high-concern range",
+        "Collision probability (8.33e-02) is in the high-concern range",
         "Underlying tracking data is 5.5 days old \u2014 treat as less certain"
       ],
       "trend": {
@@ -624,13 +622,13 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-37844 [+] vs STARLINK-34462 [+]: probability of collision 1.00e+00, priority MEDIUM (score 63.7/100).",
-        "why_it_matters": "Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 5.5 days old \u2014 treat as less certain",
+        "summary": "STARLINK-38013 [+] vs STARLINK-34911 [+]: probability of collision 8.33e-02, priority MEDIUM (score 63.8/100).",
+        "why_it_matters": "Collision probability (8.33e-02) is in the high-concern range; Underlying tracking data is 5.5 days old \u2014 treat as less certain",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (1.00e+00) is in the high-concern range",
+          "Collision probability (8.33e-02) is in the high-concern range",
           "Underlying tracking data is 5.5 days old \u2014 treat as less certain",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
@@ -638,24 +636,106 @@
       }
     },
     {
-      "object_a": "STARLINK-38477 [+]",
-      "object_b": "STARLINK-36267 [+]",
-      "norad_a": "101021",
-      "norad_b": "67198",
-      "time_utc": "2026-12-22 06:42:48.152",
-      "miss_distance_km": 0.026,
-      "relative_speed_km_s": 11.48,
-      "probability_of_collision": 0.3165,
+      "object_a": "STARLINK-37982 [+]",
+      "object_b": "STARLINK-35249 [+]",
+      "norad_a": "100285",
+      "norad_b": "65901",
+      "time_utc": "2026-12-22 21:58:13.125",
+      "miss_distance_km": 0.047,
+      "relative_speed_km_s": 7.17,
+      "probability_of_collision": 0.1434,
+      "pc_provenance": "socrates_real",
+      "priority_score": 63.7,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 24.6
+      },
+      "score_reasons": [
+        "Collision probability (1.43e-01) is in the high-concern range",
+        "Underlying tracking data is 5.5 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-37982 [+] vs STARLINK-35249 [+]: probability of collision 1.43e-01, priority MEDIUM (score 63.7/100).",
+        "why_it_matters": "Collision probability (1.43e-01) is in the high-concern range; Underlying tracking data is 5.5 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.43e-01) is in the high-concern range",
+          "Underlying tracking data is 5.5 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-38274 [+]",
+      "object_b": "STARLINK-35050 [+]",
+      "norad_a": "100380",
+      "norad_b": "65440",
+      "time_utc": "2026-12-22 18:00:29.489",
+      "miss_distance_km": 0.062,
+      "relative_speed_km_s": 0.625,
+      "probability_of_collision": 0.09503,
+      "pc_provenance": "socrates_real",
+      "priority_score": 63.5,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 23.4
+      },
+      "score_reasons": [
+        "Collision probability (9.50e-02) is in the high-concern range",
+        "Underlying tracking data is 5.6 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38274 [+] vs STARLINK-35050 [+]: probability of collision 9.50e-02, priority MEDIUM (score 63.5/100).",
+        "why_it_matters": "Collision probability (9.50e-02) is in the high-concern range; Underlying tracking data is 5.6 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (9.50e-02) is in the high-concern range",
+          "Underlying tracking data is 5.6 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-37753 [+]",
+      "object_b": "STARLINK-3748 [+]",
+      "norad_a": "100298",
+      "norad_b": "52267",
+      "time_utc": "2026-12-22 14:44:32.430",
+      "miss_distance_km": 0.024,
+      "relative_speed_km_s": 4.431,
+      "probability_of_collision": 0.3785,
       "pc_provenance": "socrates_real",
       "priority_score": 63.3,
       "priority_tier": "MEDIUM",
       "score_breakdown": {
         "pc_score": 100.0,
         "urgency_score": 0.0,
-        "freshness_score": 22.1
+        "freshness_score": 21.9
       },
       "score_reasons": [
-        "Collision probability (3.17e-01) is in the high-concern range",
+        "Collision probability (3.79e-01) is in the high-concern range",
         "Underlying tracking data is 5.7 days old \u2014 treat as less certain"
       ],
       "trend": {
@@ -665,13 +745,13 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-38477 [+] vs STARLINK-36267 [+]: probability of collision 3.17e-01, priority MEDIUM (score 63.3/100).",
-        "why_it_matters": "Collision probability (3.17e-01) is in the high-concern range; Underlying tracking data is 5.7 days old \u2014 treat as less certain",
+        "summary": "STARLINK-37753 [+] vs STARLINK-3748 [+]: probability of collision 3.79e-01, priority MEDIUM (score 63.3/100).",
+        "why_it_matters": "Collision probability (3.79e-01) is in the high-concern range; Underlying tracking data is 5.7 days old \u2014 treat as less certain",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (3.17e-01) is in the high-concern range",
+          "Collision probability (3.79e-01) is in the high-concern range",
           "Underlying tracking data is 5.7 days old \u2014 treat as less certain",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
@@ -679,24 +759,106 @@
       }
     },
     {
-      "object_a": "STARLINK-38339 [+]",
-      "object_b": "STARLINK-5218 [+]",
-      "norad_a": "100771",
-      "norad_b": "55636",
-      "time_utc": "2026-12-22 17:13:35.282",
-      "miss_distance_km": 0.077,
-      "relative_speed_km_s": 1.629,
-      "probability_of_collision": 0.06604,
+      "object_a": "STARLINK-37457 [+]",
+      "object_b": "STARLINK-31465 [+]",
+      "norad_a": "100294",
+      "norad_b": "59012",
+      "time_utc": "2026-12-22 15:17:11.202",
+      "miss_distance_km": 0.013,
+      "relative_speed_km_s": 0.473,
+      "probability_of_collision": 1.0,
       "pc_provenance": "socrates_real",
-      "priority_score": 62.3,
+      "priority_score": 63.0,
       "priority_tier": "MEDIUM",
       "score_breakdown": {
         "pc_score": 100.0,
         "urgency_score": 0.0,
-        "freshness_score": 15.6
+        "freshness_score": 19.8
       },
       "score_reasons": [
-        "Collision probability (6.60e-02) is in the high-concern range",
+        "Collision probability (1.00e+00) is in the high-concern range",
+        "Underlying tracking data is 5.8 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-37457 [+] vs STARLINK-31465 [+]: probability of collision 1.00e+00, priority MEDIUM (score 63.0/100).",
+        "why_it_matters": "Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 5.8 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.00e+00) is in the high-concern range",
+          "Underlying tracking data is 5.8 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-1333 [P]",
+      "object_b": "STARLINK-11124 [+]",
+      "norad_a": "45580",
+      "norad_b": "59952",
+      "time_utc": "2026-12-23 13:16:24.748",
+      "miss_distance_km": 0.012,
+      "relative_speed_km_s": 10.584,
+      "probability_of_collision": 1.0,
+      "pc_provenance": "socrates_real",
+      "priority_score": 62.5,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 16.5
+      },
+      "score_reasons": [
+        "Collision probability (1.00e+00) is in the high-concern range",
+        "Underlying tracking data is 6.0 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-1333 [P] vs STARLINK-11124 [+]: probability of collision 1.00e+00, priority MEDIUM (score 62.5/100).",
+        "why_it_matters": "Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.0 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.00e+00) is in the high-concern range",
+          "Underlying tracking data is 6.0 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-37999 [+]",
+      "object_b": "STARLINK-35392 [+]",
+      "norad_a": "100486",
+      "norad_b": "65823",
+      "time_utc": "2026-12-23 15:37:06.272",
+      "miss_distance_km": 0.054,
+      "relative_speed_km_s": 2.111,
+      "probability_of_collision": 0.1214,
+      "pc_provenance": "socrates_real",
+      "priority_score": 62.2,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 14.9
+      },
+      "score_reasons": [
+        "Collision probability (1.21e-01) is in the high-concern range",
         "Underlying tracking data is 6.1 days old \u2014 treat as less certain"
       ],
       "trend": {
@@ -706,13 +868,13 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-38339 [+] vs STARLINK-5218 [+]: probability of collision 6.60e-02, priority MEDIUM (score 62.3/100).",
-        "why_it_matters": "Collision probability (6.60e-02) is in the high-concern range; Underlying tracking data is 6.1 days old \u2014 treat as less certain",
+        "summary": "STARLINK-37999 [+] vs STARLINK-35392 [+]: probability of collision 1.21e-01, priority MEDIUM (score 62.2/100).",
+        "why_it_matters": "Collision probability (1.21e-01) is in the high-concern range; Underlying tracking data is 6.1 days old \u2014 treat as less certain",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (6.60e-02) is in the high-concern range",
+          "Collision probability (1.21e-01) is in the high-concern range",
           "Underlying tracking data is 6.1 days old \u2014 treat as less certain",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
@@ -720,21 +882,185 @@
       }
     },
     {
-      "object_a": "STARLINK-38266 [+]",
-      "object_b": "STARLINK-37567 [+]",
-      "norad_a": "100255",
-      "norad_b": "68903",
-      "time_utc": "2026-12-22 19:03:59.497",
-      "miss_distance_km": 0.018,
-      "relative_speed_km_s": 14.634,
+      "object_a": "STARLINK-37980 [+]",
+      "object_b": "STARLINK-35624 [+]",
+      "norad_a": "100283",
+      "norad_b": "66166",
+      "time_utc": "2026-12-23 04:38:33.709",
+      "miss_distance_km": 0.008,
+      "relative_speed_km_s": 2.576,
       "probability_of_collision": 1.0,
       "pc_provenance": "socrates_real",
-      "priority_score": 61.8,
+      "priority_score": 62.1,
       "priority_tier": "MEDIUM",
       "score_breakdown": {
         "pc_score": 100.0,
         "urgency_score": 0.0,
-        "freshness_score": 11.9
+        "freshness_score": 13.8
+      },
+      "score_reasons": [
+        "Collision probability (1.00e+00) is in the high-concern range",
+        "Underlying tracking data is 6.2 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-37980 [+] vs STARLINK-35624 [+]: probability of collision 1.00e+00, priority MEDIUM (score 62.1/100).",
+        "why_it_matters": "Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.00e+00) is in the high-concern range",
+          "Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-37674 [+]",
+      "object_b": "STARLINK-31449 [+]",
+      "norad_a": "100278",
+      "norad_b": "58966",
+      "time_utc": "2026-12-23 11:07:45.142",
+      "miss_distance_km": 0.039,
+      "relative_speed_km_s": 11.762,
+      "probability_of_collision": 0.1686,
+      "pc_provenance": "socrates_real",
+      "priority_score": 62.0,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 13.1
+      },
+      "score_reasons": [
+        "Collision probability (1.69e-01) is in the high-concern range",
+        "Underlying tracking data is 6.2 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-37674 [+] vs STARLINK-31449 [+]: probability of collision 1.69e-01, priority MEDIUM (score 62.0/100).",
+        "why_it_matters": "Collision probability (1.69e-01) is in the high-concern range; Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.69e-01) is in the high-concern range",
+          "Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-38164 [+]",
+      "object_b": "STARLINK-37768 [+]",
+      "norad_a": "100224",
+      "norad_b": "69331",
+      "time_utc": "2026-12-23 16:51:54.675",
+      "miss_distance_km": 0.052,
+      "relative_speed_km_s": 2.924,
+      "probability_of_collision": 0.1264,
+      "pc_provenance": "socrates_real",
+      "priority_score": 62.0,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 13.6
+      },
+      "score_reasons": [
+        "Collision probability (1.26e-01) is in the high-concern range",
+        "Underlying tracking data is 6.2 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38164 [+] vs STARLINK-37768 [+]: probability of collision 1.26e-01, priority MEDIUM (score 62.0/100).",
+        "why_it_matters": "Collision probability (1.26e-01) is in the high-concern range; Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (1.26e-01) is in the high-concern range",
+          "Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-38025 [+]",
+      "object_b": "STARLINK-4303 [+]",
+      "norad_a": "100427",
+      "norad_b": "53544",
+      "time_utc": "2026-12-23 04:43:03.364",
+      "miss_distance_km": 0.065,
+      "relative_speed_km_s": 5.395,
+      "probability_of_collision": 0.08459,
+      "pc_provenance": "socrates_real",
+      "priority_score": 62.0,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 13.2
+      },
+      "score_reasons": [
+        "Collision probability (8.46e-02) is in the high-concern range",
+        "Underlying tracking data is 6.2 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38025 [+] vs STARLINK-4303 [+]: probability of collision 8.46e-02, priority MEDIUM (score 62.0/100).",
+        "why_it_matters": "Collision probability (8.46e-02) is in the high-concern range; Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (8.46e-02) is in the high-concern range",
+          "Underlying tracking data is 6.2 days old \u2014 treat as less certain",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-37913 [+]",
+      "object_b": "STARLINK-32308 [+]",
+      "norad_a": "100488",
+      "norad_b": "61663",
+      "time_utc": "2026-12-23 14:09:21.830",
+      "miss_distance_km": 0.018,
+      "relative_speed_km_s": 2.117,
+      "probability_of_collision": 1.0,
+      "pc_provenance": "socrates_real",
+      "priority_score": 61.7,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 11.6
       },
       "score_reasons": [
         "Collision probability (1.00e+00) is in the high-concern range",
@@ -747,7 +1073,7 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-38266 [+] vs STARLINK-37567 [+]: probability of collision 1.00e+00, priority MEDIUM (score 61.8/100).",
+        "summary": "STARLINK-37913 [+] vs STARLINK-32308 [+]: probability of collision 1.00e+00, priority MEDIUM (score 61.7/100).",
         "why_it_matters": "Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.3 days old \u2014 treat as less certain",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
@@ -761,219 +1087,14 @@
       }
     },
     {
-      "object_a": "ION SCV-004 [+]",
-      "object_b": "STARLINK-34633 [+]",
-      "norad_a": "50993",
-      "norad_b": "64804",
-      "time_utc": "2026-12-22 19:37:44.896",
-      "miss_distance_km": 0.031,
-      "relative_speed_km_s": 9.14,
-      "probability_of_collision": 0.09669,
-      "pc_provenance": "socrates_real",
-      "priority_score": 61.8,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 12.3
-      },
-      "score_reasons": [
-        "Collision probability (9.67e-02) is in the high-concern range",
-        "Underlying tracking data is 6.3 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "ION SCV-004 [+] vs STARLINK-34633 [+]: probability of collision 9.67e-02, priority MEDIUM (score 61.8/100).",
-        "why_it_matters": "Collision probability (9.67e-02) is in the high-concern range; Underlying tracking data is 6.3 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (9.67e-02) is in the high-concern range",
-          "Underlying tracking data is 6.3 days old \u2014 treat as less certain",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37394 [+]",
-      "object_b": "STARLINK-35277 [+]",
-      "norad_a": "100475",
-      "norad_b": "65832",
-      "time_utc": "2026-12-22 13:59:45.444",
-      "miss_distance_km": 0.059,
-      "relative_speed_km_s": 1.961,
-      "probability_of_collision": 0.1033,
-      "pc_provenance": "socrates_real",
-      "priority_score": 61.1,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 7.3
-      },
-      "score_reasons": [
-        "Collision probability (1.03e-01) is in the high-concern range",
-        "Underlying tracking data is 6.6 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-37394 [+] vs STARLINK-35277 [+]: probability of collision 1.03e-01, priority MEDIUM (score 61.1/100).",
-        "why_it_matters": "Collision probability (1.03e-01) is in the high-concern range; Underlying tracking data is 6.6 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (1.03e-01) is in the high-concern range",
-          "Underlying tracking data is 6.6 days old \u2014 treat as less certain",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37808 [+]",
-      "object_b": "STARLINK-37217 [+]",
-      "norad_a": "100045",
-      "norad_b": "68335",
-      "time_utc": "2026-12-23 00:13:48.850",
-      "miss_distance_km": 0.05,
-      "relative_speed_km_s": 11.956,
-      "probability_of_collision": 0.1046,
-      "pc_provenance": "socrates_real",
-      "priority_score": 60.7,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 4.9
-      },
-      "score_reasons": [
-        "Collision probability (1.05e-01) is in the high-concern range",
-        "Underlying tracking data is 6.7 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-37808 [+] vs STARLINK-37217 [+]: probability of collision 1.05e-01, priority MEDIUM (score 60.7/100).",
-        "why_it_matters": "Collision probability (1.05e-01) is in the high-concern range; Underlying tracking data is 6.7 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (1.05e-01) is in the high-concern range",
-          "Underlying tracking data is 6.7 days old \u2014 treat as less certain",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-38229 [+]",
-      "object_b": "STARLINK-34608 [+]",
-      "norad_a": "100548",
-      "norad_b": "64810",
-      "time_utc": "2026-12-23 02:18:03.037",
-      "miss_distance_km": 0.062,
-      "relative_speed_km_s": 12.389,
-      "probability_of_collision": 0.06985,
-      "pc_provenance": "socrates_real",
-      "priority_score": 60.2,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 1.6
-      },
-      "score_reasons": [
-        "Collision probability (6.98e-02) is in the high-concern range",
-        "Underlying tracking data is 6.9 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-38229 [+] vs STARLINK-34608 [+]: probability of collision 6.98e-02, priority MEDIUM (score 60.2/100).",
-        "why_it_matters": "Collision probability (6.98e-02) is in the high-concern range; Underlying tracking data is 6.9 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (6.98e-02) is in the high-concern range",
-          "Underlying tracking data is 6.9 days old \u2014 treat as less certain",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37797 [+]",
-      "object_b": "STARLINK-35413 [+]",
-      "norad_a": "100052",
-      "norad_b": "65886",
-      "time_utc": "2026-12-23 05:52:19.820",
-      "miss_distance_km": 0.024,
-      "relative_speed_km_s": 12.218,
-      "probability_of_collision": 0.343,
-      "pc_provenance": "socrates_real",
-      "priority_score": 60.1,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 0.5
-      },
-      "score_reasons": [
-        "Collision probability (3.43e-01) is in the high-concern range",
-        "Underlying tracking data is 7.0 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-37797 [+] vs STARLINK-35413 [+]: probability of collision 3.43e-01, priority MEDIUM (score 60.1/100).",
-        "why_it_matters": "Collision probability (3.43e-01) is in the high-concern range; Underlying tracking data is 7.0 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (3.43e-01) is in the high-concern range",
-          "Underlying tracking data is 7.0 days old \u2014 treat as less certain",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37550 [+]",
-      "object_b": "STARLINK-35242 [+]",
-      "norad_a": "100277",
-      "norad_b": "65493",
-      "time_utc": "2026-12-23 23:37:41.790",
-      "miss_distance_km": 0.006,
-      "relative_speed_km_s": 12.22,
-      "probability_of_collision": 1.0,
+      "object_a": "STARLINK-38237 [+]",
+      "object_b": "STARLINK-4363 [+]",
+      "norad_a": "100373",
+      "norad_b": "53220",
+      "time_utc": "2026-12-24 09:38:08.229",
+      "miss_distance_km": 0.034,
+      "relative_speed_km_s": 14.91,
+      "probability_of_collision": 0.1435,
       "pc_provenance": "socrates_real",
       "priority_score": 60.0,
       "priority_tier": "MEDIUM",
@@ -983,175 +1104,7 @@
         "freshness_score": 0.0
       },
       "score_reasons": [
-        "Collision probability (1.00e+00) is in the high-concern range",
-        "Underlying tracking data is 7.9 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-37550 [+] vs STARLINK-35242 [+]: probability of collision 1.00e+00, priority MEDIUM (score 60.0/100).",
-        "why_it_matters": "Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 7.9 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (1.00e+00) is in the high-concern range",
-          "Underlying tracking data is 7.9 days old \u2014 treat as less certain",
-          "Underlying tracking data is more than 7 days old.",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37811 [+]",
-      "object_b": "STARLINK-37288 [+]",
-      "norad_a": "100296",
-      "norad_b": "68551",
-      "time_utc": "2026-12-23 19:36:06.244",
-      "miss_distance_km": 0.024,
-      "relative_speed_km_s": 8.202,
-      "probability_of_collision": 0.3649,
-      "pc_provenance": "socrates_real",
-      "priority_score": 60.0,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 0.0
-      },
-      "score_reasons": [
-        "Collision probability (3.65e-01) is in the high-concern range",
-        "Underlying tracking data is 7.8 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-37811 [+] vs STARLINK-37288 [+]: probability of collision 3.65e-01, priority MEDIUM (score 60.0/100).",
-        "why_it_matters": "Collision probability (3.65e-01) is in the high-concern range; Underlying tracking data is 7.8 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (3.65e-01) is in the high-concern range",
-          "Underlying tracking data is 7.8 days old \u2014 treat as less certain",
-          "Underlying tracking data is more than 7 days old.",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-37697 [+]",
-      "object_b": "STARLINK-35161 [+]",
-      "norad_a": "100272",
-      "norad_b": "65936",
-      "time_utc": "2026-12-23 19:05:03.708",
-      "miss_distance_km": 0.025,
-      "relative_speed_km_s": 7.864,
-      "probability_of_collision": 0.347,
-      "pc_provenance": "socrates_real",
-      "priority_score": 60.0,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 0.0
-      },
-      "score_reasons": [
-        "Collision probability (3.47e-01) is in the high-concern range",
-        "Underlying tracking data is 7.8 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-37697 [+] vs STARLINK-35161 [+]: probability of collision 3.47e-01, priority MEDIUM (score 60.0/100).",
-        "why_it_matters": "Collision probability (3.47e-01) is in the high-concern range; Underlying tracking data is 7.8 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (3.47e-01) is in the high-concern range",
-          "Underlying tracking data is 7.8 days old \u2014 treat as less certain",
-          "Underlying tracking data is more than 7 days old.",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-36793 [+]",
-      "object_b": "STARLINK-33762 [+]",
-      "norad_a": "100500",
-      "norad_b": "63442",
-      "time_utc": "2026-12-23 18:02:56.155",
-      "miss_distance_km": 0.027,
-      "relative_speed_km_s": 6.808,
-      "probability_of_collision": 0.3313,
-      "pc_provenance": "socrates_real",
-      "priority_score": 60.0,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 0.0
-      },
-      "score_reasons": [
-        "Collision probability (3.31e-01) is in the high-concern range",
-        "Underlying tracking data is 7.7 days old \u2014 treat as less certain"
-      ],
-      "trend": {
-        "direction": "insufficient_data",
-        "pc_change_ratio": null,
-        "miss_distance_change_km": null,
-        "observations": 1
-      },
-      "analysis": {
-        "summary": "STARLINK-36793 [+] vs STARLINK-33762 [+]: probability of collision 3.31e-01, priority MEDIUM (score 60.0/100).",
-        "why_it_matters": "Collision probability (3.31e-01) is in the high-concern range; Underlying tracking data is 7.7 days old \u2014 treat as less certain",
-        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
-        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
-        "confidence": "low",
-        "limitations": [
-          "Collision probability (3.31e-01) is in the high-concern range",
-          "Underlying tracking data is 7.7 days old \u2014 treat as less certain",
-          "Underlying tracking data is more than 7 days old.",
-          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
-        ],
-        "source": "rule_based_fallback"
-      }
-    },
-    {
-      "object_a": "STARLINK-38152 [+]",
-      "object_b": "STARLINK-36791 [+]",
-      "norad_a": "100157",
-      "norad_b": "68111",
-      "time_utc": "2026-12-23 12:40:31.513",
-      "miss_distance_km": 0.028,
-      "relative_speed_km_s": 9.063,
-      "probability_of_collision": 0.3047,
-      "pc_provenance": "socrates_real",
-      "priority_score": 60.0,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "pc_score": 100.0,
-        "urgency_score": 0.0,
-        "freshness_score": 0.0
-      },
-      "score_reasons": [
-        "Collision probability (3.05e-01) is in the high-concern range",
+        "Collision probability (1.43e-01) is in the high-concern range",
         "Underlying tracking data is 7.1 days old \u2014 treat as less certain"
       ],
       "trend": {
@@ -1161,13 +1114,13 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-38152 [+] vs STARLINK-36791 [+]: probability of collision 3.05e-01, priority MEDIUM (score 60.0/100).",
-        "why_it_matters": "Collision probability (3.05e-01) is in the high-concern range; Underlying tracking data is 7.1 days old \u2014 treat as less certain",
+        "summary": "STARLINK-38237 [+] vs STARLINK-4363 [+]: probability of collision 1.43e-01, priority MEDIUM (score 60.0/100).",
+        "why_it_matters": "Collision probability (1.43e-01) is in the high-concern range; Underlying tracking data is 7.1 days old \u2014 treat as less certain",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (3.05e-01) is in the high-concern range",
+          "Collision probability (1.43e-01) is in the high-concern range",
           "Underlying tracking data is 7.1 days old \u2014 treat as less certain",
           "Underlying tracking data is more than 7 days old.",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
@@ -1176,14 +1129,14 @@
       }
     },
     {
-      "object_a": "STARLINK-37698 [+]",
-      "object_b": "STARLINK-32190 [+]",
-      "norad_a": "100423",
-      "norad_b": "60318",
-      "time_utc": "2026-12-23 16:32:21.461",
-      "miss_distance_km": 0.052,
-      "relative_speed_km_s": 12.105,
-      "probability_of_collision": 0.09977,
+      "object_a": "STARLINK-38293 [+]",
+      "object_b": "STARLINK-37659 [+]",
+      "norad_a": "100387",
+      "norad_b": "69139",
+      "time_utc": "2026-12-24 12:48:55.310",
+      "miss_distance_km": 0.072,
+      "relative_speed_km_s": 2.533,
+      "probability_of_collision": 0.07451,
       "pc_provenance": "socrates_real",
       "priority_score": 60.0,
       "priority_tier": "MEDIUM",
@@ -1193,8 +1146,8 @@
         "freshness_score": 0.0
       },
       "score_reasons": [
-        "Collision probability (9.98e-02) is in the high-concern range",
-        "Underlying tracking data is 7.5 days old \u2014 treat as less certain"
+        "Collision probability (7.45e-02) is in the high-concern range",
+        "Underlying tracking data is 7.4 days old \u2014 treat as less certain"
       ],
       "trend": {
         "direction": "insufficient_data",
@@ -1203,14 +1156,56 @@
         "observations": 1
       },
       "analysis": {
-        "summary": "STARLINK-37698 [+] vs STARLINK-32190 [+]: probability of collision 9.98e-02, priority MEDIUM (score 60.0/100).",
-        "why_it_matters": "Collision probability (9.98e-02) is in the high-concern range; Underlying tracking data is 7.5 days old \u2014 treat as less certain",
+        "summary": "STARLINK-38293 [+] vs STARLINK-37659 [+]: probability of collision 7.45e-02, priority MEDIUM (score 60.0/100).",
+        "why_it_matters": "Collision probability (7.45e-02) is in the high-concern range; Underlying tracking data is 7.4 days old \u2014 treat as less certain",
         "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
         "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
         "confidence": "low",
         "limitations": [
-          "Collision probability (9.98e-02) is in the high-concern range",
-          "Underlying tracking data is 7.5 days old \u2014 treat as less certain",
+          "Collision probability (7.45e-02) is in the high-concern range",
+          "Underlying tracking data is 7.4 days old \u2014 treat as less certain",
+          "Underlying tracking data is more than 7 days old.",
+          "Fewer than 3 observations available \u2014 trend estimate is preliminary."
+        ],
+        "source": "rule_based_fallback"
+      }
+    },
+    {
+      "object_a": "STARLINK-38026 [+]",
+      "object_b": "STARLINK-37897 [+]",
+      "norad_a": "100408",
+      "norad_b": "69531",
+      "time_utc": "2026-12-24 13:16:31.714",
+      "miss_distance_km": 0.075,
+      "relative_speed_km_s": 7.526,
+      "probability_of_collision": 0.06298,
+      "pc_provenance": "socrates_real",
+      "priority_score": 60.0,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "pc_score": 100.0,
+        "urgency_score": 0.0,
+        "freshness_score": 0.0
+      },
+      "score_reasons": [
+        "Collision probability (6.30e-02) is in the high-concern range",
+        "Underlying tracking data is 7.1 days old \u2014 treat as less certain"
+      ],
+      "trend": {
+        "direction": "insufficient_data",
+        "pc_change_ratio": null,
+        "miss_distance_change_km": null,
+        "observations": 1
+      },
+      "analysis": {
+        "summary": "STARLINK-38026 [+] vs STARLINK-37897 [+]: probability of collision 6.30e-02, priority MEDIUM (score 60.0/100).",
+        "why_it_matters": "Collision probability (6.30e-02) is in the high-concern range; Underlying tracking data is 7.1 days old \u2014 treat as less certain",
+        "trend_explanation": "Only one observation is available so far; no trend can be established yet.",
+        "suggested_next_step": "Continue monitoring and re-screen as the event approaches.",
+        "confidence": "low",
+        "limitations": [
+          "Collision probability (6.30e-02) is in the high-concern range",
+          "Underlying tracking data is 7.1 days old \u2014 treat as less certain",
           "Underlying tracking data is more than 7 days old.",
           "Fewer than 3 observations available \u2014 trend estimate is preliminary."
         ],
