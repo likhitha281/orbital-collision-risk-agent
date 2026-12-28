@@ -1,19 +1,19 @@
 # Orbital Collision-Risk Triage Report
 
 - Data source: CelesTrak SOCRATES Plus (real conjunction data)
-- Generated: 2026-12-27T17:57:16+00:00
+- Generated: 2026-12-28T05:52:17+00:00
 - Conjunctions flagged: 30
 
-## 1. SOYUZ-MS 29 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 1. SOYUZ-MS 29 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100057 / 25544
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**SOYUZ-MS 29 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**SOYUZ-MS 29 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -25,16 +25,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 2. PROGRESS-MS 35 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 2. PROGRESS-MS 35 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100712 / 25544
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 35 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 35 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -46,16 +46,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 3. CREW DRAGON 13 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 3. CREW DRAGON 13 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100882 / 25544
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CREW DRAGON 13 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CREW DRAGON 13 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -67,16 +67,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 4. PROGRESS-MS 36 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 4. PROGRESS-MS 36 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101457 / 25544
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 36 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 36 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -88,16 +88,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 5. CYGNUS NG-25 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 5. CYGNUS NG-25 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101527 / 25544
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CYGNUS NG-25 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CYGNUS NG-25 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -109,16 +109,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 6. SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 6. SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100057 / 26400
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -130,16 +130,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 7. PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 7. PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100712 / 26400
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -151,16 +151,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 8. CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 8. CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100882 / 26400
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -172,16 +172,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 9. PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 9. PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101457 / 26400
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -193,16 +193,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 10. CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 10. CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101527 / 26400
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -214,16 +214,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 11. SOYUZ-MS 29 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 11. SOYUZ-MS 29 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100057 / 26700
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**SOYUZ-MS 29 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**SOYUZ-MS 29 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -235,16 +235,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 12. PROGRESS-MS 35 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 12. PROGRESS-MS 35 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100712 / 26700
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 35 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 35 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -256,16 +256,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 13. CREW DRAGON 13 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 13. CREW DRAGON 13 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100882 / 26700
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CREW DRAGON 13 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CREW DRAGON 13 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -277,16 +277,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 14. PROGRESS-MS 36 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 14. PROGRESS-MS 36 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101457 / 26700
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 36 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 36 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -298,16 +298,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 15. CYGNUS NG-25 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 15. CYGNUS NG-25 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101527 / 26700
-- TCA (UTC): 2026-12-27 09:06:29.211
+- TCA (UTC): 2026-12-27 16:54:11.637
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CYGNUS NG-25 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CYGNUS NG-25 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -319,16 +319,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 16. SOYUZ-MS 29 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 16. SOYUZ-MS 29 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100057 / 25544
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**SOYUZ-MS 29 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**SOYUZ-MS 29 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -340,16 +340,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 17. PROGRESS-MS 35 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 17. PROGRESS-MS 35 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100712 / 25544
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 35 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 35 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -361,16 +361,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 18. CREW DRAGON 13 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 18. CREW DRAGON 13 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100882 / 25544
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CREW DRAGON 13 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CREW DRAGON 13 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -382,16 +382,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 19. PROGRESS-MS 36 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 19. PROGRESS-MS 36 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101457 / 25544
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 36 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 36 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -403,16 +403,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 20. CYGNUS NG-25 [+] vs ISS (ZARYA) [+] — HIGH (100.0/100)
+## 20. CYGNUS NG-25 [+] vs ISS (ZARYA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101527 / 25544
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CYGNUS NG-25 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CYGNUS NG-25 [+] vs ISS (ZARYA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -424,16 +424,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 21. SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 21. SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100057 / 26400
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**SOYUZ-MS 29 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -445,16 +445,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 22. PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 22. PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100712 / 26400
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 35 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -466,16 +466,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 23. CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 23. CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100882 / 26400
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CREW DRAGON 13 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -487,16 +487,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 24. PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 24. PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101457 / 26400
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 36 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -508,16 +508,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 25. CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+] — HIGH (100.0/100)
+## 25. CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101527 / 26400
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CYGNUS NG-25 [+] vs ISS (ZVEZDA) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -529,16 +529,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 26. SOYUZ-MS 29 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 26. SOYUZ-MS 29 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100057 / 26700
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**SOYUZ-MS 29 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**SOYUZ-MS 29 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -550,16 +550,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 27. PROGRESS-MS 35 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 27. PROGRESS-MS 35 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100712 / 26700
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 35 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 35 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -571,16 +571,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 28. CREW DRAGON 13 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 28. CREW DRAGON 13 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 100882 / 26700
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CREW DRAGON 13 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CREW DRAGON 13 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -592,16 +592,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 29. PROGRESS-MS 36 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 29. PROGRESS-MS 36 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101457 / 26700
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**PROGRESS-MS 36 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**PROGRESS-MS 36 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
@@ -613,16 +613,16 @@
 
 *Limitations*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 30. CYGNUS NG-25 [+] vs ISS (DESTINY) [+] — HIGH (100.0/100)
+## 30. CYGNUS NG-25 [+] vs ISS (DESTINY) [+] — HIGH (99.9/100)
 
 - NORAD IDs: 101527 / 26700
-- TCA (UTC): 2026-12-27 09:47:15.374
+- TCA (UTC): 2026-12-27 17:28:30.159
 - Miss distance: **0.0 km**
 - Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=100.0, freshness=100.0
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=99.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**CYGNUS NG-25 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 100.0/100).**
+**CYGNUS NG-25 [+] vs ISS (DESTINY) [+]: probability of collision 1.00e+00, priority HIGH (score 99.9/100).**
 
 *Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Closest approach is soon (0.0h away)
 
