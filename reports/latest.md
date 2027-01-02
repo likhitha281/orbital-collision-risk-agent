@@ -1,21 +1,21 @@
 # Orbital Collision-Risk Triage Report
 
 - Data source: CelesTrak SOCRATES Plus (real conjunction data)
-- Generated: 2027-01-02T05:46:46+00:00
+- Generated: 2027-01-02T18:09:15+00:00
 - Conjunctions flagged: 30
 
-## 1. VSP RF C1 [+] vs STARLINK-35986 [+] — HIGH (93.4/100)
+## 1. FOX-1CLIFF (AO-95) [+] vs STARLINK-30409 [+] — HIGH (99.8/100)
 
-- NORAD IDs: 59136 / 66853
-- TCA (UTC): 2027-01-02 21:09:48.195
-- Miss distance: **0.031 km**
-- Probability of collision (real, SOCRATES): **9.967e-02**
-- Priority breakdown: Pc=100.0, urgency=85.8, freshness=79.4
+- NORAD IDs: 43770 / 57820
+- TCA (UTC): 2027-01-02 10:38:11.801
+- Miss distance: **0.047 km**
+- Probability of collision (real, SOCRATES): **4.375e-02**
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=98.5
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**VSP RF C1 [+] vs STARLINK-35986 [+]: probability of collision 9.97e-02, priority HIGH (score 93.4/100).**
+**FOX-1CLIFF (AO-95) [+] vs STARLINK-30409 [+]: probability of collision 4.37e-02, priority HIGH (score 99.8/100).**
 
-*Why it matters*: Collision probability (9.97e-02) is in the high-concern range; Closest approach is soon (15.4h away)
+*Why it matters*: Collision probability (4.37e-02) is in the high-concern range; Closest approach is soon (0.0h away)
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -23,20 +23,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (9.97e-02) is in the high-concern range; Closest approach is soon (15.4h away); Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (4.37e-02) is in the high-concern range; Closest approach is soon (0.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 2. STARLINK-37480 [+] vs STARLINK-31523 [+] — HIGH (90.3/100)
+## 2. STARLINK-38430 [+] vs STARLINK-30569 [+] — HIGH (99.5/100)
 
-- NORAD IDs: 100287 / 59220
-- TCA (UTC): 2027-01-03 02:13:12.809
-- Miss distance: **0.066 km**
-- Probability of collision (real, SOCRATES): **7.994e-02**
-- Priority breakdown: Pc=100.0, urgency=78.1, freshness=71.8
+- NORAD IDs: 101180 / 58068
+- TCA (UTC): 2027-01-02 21:05:56.116
+- Miss distance: **0.082 km**
+- Probability of collision (real, SOCRATES): **4.622e-02**
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=96.7
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37480 [+] vs STARLINK-31523 [+]: probability of collision 7.99e-02, priority HIGH (score 90.3/100).**
+**STARLINK-38430 [+] vs STARLINK-30569 [+]: probability of collision 4.62e-02, priority HIGH (score 99.5/100).**
 
-*Why it matters*: Collision probability (7.99e-02) is in the high-concern range; Closest approach is soon (20.4h away)
+*Why it matters*: Collision probability (4.62e-02) is in the high-concern range; Closest approach is soon (2.9h away)
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -44,20 +44,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (7.99e-02) is in the high-concern range; Closest approach is soon (20.4h away); Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (4.62e-02) is in the high-concern range; Closest approach is soon (2.9h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 3. STARLINK-37810 [+] vs STARLINK-3887 [+] — HIGH (88.7/100)
+## 3. STARLINK-37874 [+] vs STARLINK-31492 [+] — HIGH (96.9/100)
 
-- NORAD IDs: 100292 / 52484
-- TCA (UTC): 2027-01-03 05:22:15.271
-- Miss distance: **0.028 km**
-- Probability of collision (real, SOCRATES): **3.105e-01**
-- Priority breakdown: Pc=100.0, urgency=73.3, freshness=69.2
+- NORAD IDs: 100300 / 59212
+- TCA (UTC): 2027-01-03 00:09:28.671
+- Miss distance: **0.03 km**
+- Probability of collision (real, SOCRATES): **2.822e-01**
+- Priority breakdown: Pc=100.0, urgency=100.0, freshness=79.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37810 [+] vs STARLINK-3887 [+]: probability of collision 3.10e-01, priority HIGH (score 88.7/100).**
+**STARLINK-37874 [+] vs STARLINK-31492 [+]: probability of collision 2.82e-01, priority HIGH (score 96.9/100).**
 
-*Why it matters*: Collision probability (3.10e-01) is in the high-concern range; Closest approach is soon (23.6h away)
+*Why it matters*: Collision probability (2.82e-01) is in the high-concern range; Closest approach is soon (6.0h away)
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -65,20 +65,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (3.10e-01) is in the high-concern range; Closest approach is soon (23.6h away); Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (2.82e-01) is in the high-concern range; Closest approach is soon (6.0h away); Fewer than 3 observations available — trend estimate is preliminary.
 
-## 4. FLOCK 4G-33 [P] vs STARLINK-33701 [+] — HIGH (88.7/100)
+## 4. STARLINK-38027 [+] vs STARLINK-3644 [+] — HIGH (86.7/100)
 
-- NORAD IDs: 62685 / 63464
-- TCA (UTC): 2027-01-03 10:41:47.865
-- Miss distance: **0.029 km**
-- Probability of collision (real, SOCRATES): **1.069e-01**
-- Priority breakdown: Pc=100.0, urgency=65.3, freshness=82.6
+- NORAD IDs: 100429 / 51987
+- TCA (UTC): 2027-01-04 02:04:28.347
+- Miss distance: **0.082 km**
+- Probability of collision (real, SOCRATES): **5.312e-02**
+- Priority breakdown: Pc=100.0, urgency=60.7, freshness=76.7
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**FLOCK 4G-33 [P] vs STARLINK-33701 [+]: probability of collision 1.07e-01, priority HIGH (score 88.7/100).**
+**STARLINK-38027 [+] vs STARLINK-3644 [+]: probability of collision 5.31e-02, priority HIGH (score 86.7/100).**
 
-*Why it matters*: Collision probability (1.07e-01) is in the high-concern range; Closest approach is soon (28.9h away)
+*Why it matters*: Collision probability (5.31e-02) is in the high-concern range
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -86,41 +86,146 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (1.07e-01) is in the high-concern range; Closest approach is soon (28.9h away); Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (5.31e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 5. STARLINK-1417 [P] vs STARLINK-32607 [+] — HIGH (72.6/100)
+## 5. STARLINK-30526 [P] vs STARLINK-33651 [+] — HIGH (84.3/100)
+
+- NORAD IDs: 58006 / 63588
+- TCA (UTC): 2027-01-04 05:58:59.672
+- Miss distance: **0.085 km**
+- Probability of collision (real, SOCRATES): **5.198e-02**
+- Priority breakdown: Pc=100.0, urgency=54.8, freshness=70.7
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-30526 [P] vs STARLINK-33651 [+]: probability of collision 5.20e-02, priority HIGH (score 84.3/100).**
+
+*Why it matters*: Collision probability (5.20e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (5.20e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 6. STARLINK-37874 [+] vs STARLINK-34847 [+] — HIGH (84.1/100)
+
+- NORAD IDs: 100300 / 65211
+- TCA (UTC): 2027-01-04 02:43:29.238
+- Miss distance: **0.076 km**
+- Probability of collision (real, SOCRATES): **6.318e-02**
+- Priority breakdown: Pc=100.0, urgency=59.7, freshness=61.0
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-37874 [+] vs STARLINK-34847 [+]: probability of collision 6.32e-02, priority HIGH (score 84.1/100).**
+
+*Why it matters*: Collision probability (6.32e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (6.32e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 7. STARLINK-37985 [+] vs STARLINK-4290 [+] — HIGH (83.4/100)
+
+- NORAD IDs: 100477 / 53006
+- TCA (UTC): 2027-01-04 03:09:48.076
+- Miss distance: **0.091 km**
+- Probability of collision (real, SOCRATES): **4.758e-02**
+- Priority breakdown: Pc=100.0, urgency=59.1, freshness=57.7
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-37985 [+] vs STARLINK-4290 [+]: probability of collision 4.76e-02, priority HIGH (score 83.4/100).**
+
+*Why it matters*: Collision probability (4.76e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (4.76e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 8. USA 55 [?] vs STARLINK-37373 [+] — HIGH (82.0/100)
+
+- NORAD IDs: 20547 / 68848
+- TCA (UTC): 2027-01-04 12:09:16.099
+- Miss distance: **0.036 km**
+- Probability of collision (real, SOCRATES): **4.957e-02**
+- Priority breakdown: Pc=100.0, urgency=45.5, freshness=71.2
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**USA 55 [?] vs STARLINK-37373 [+]: probability of collision 4.96e-02, priority HIGH (score 82.0/100).**
+
+*Why it matters*: Collision probability (4.96e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (4.96e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 9. STARLINK-38263 [+] vs STARLINK-34923 [+] — HIGH (80.7/100)
+
+- NORAD IDs: 100264 / 65247
+- TCA (UTC): 2027-01-04 15:15:09.815
+- Miss distance: **0.063 km**
+- Probability of collision (real, SOCRATES): **9.349e-02**
+- Priority breakdown: Pc=100.0, urgency=40.8, freshness=70.2
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-38263 [+] vs STARLINK-34923 [+]: probability of collision 9.35e-02, priority HIGH (score 80.7/100).**
+
+*Why it matters*: Collision probability (9.35e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (9.35e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 10. STARLINK-1417 [P] vs STARLINK-32607 [+] — HIGH (77.3/100)
 
 - NORAD IDs: 45693 / 61977
 - TCA (UTC): 2027-01-04 13:43:23.235
 - Miss distance: **0.063 km**
 - Probability of collision (real, SOCRATES): **7.246e-02**
-- Priority breakdown: Pc=100.0, urgency=24.3, freshness=43.6
-- Trend: **insufficient_data** (1 observation(s) so far)
+- Priority breakdown: Pc=100.0, urgency=43.1, freshness=43.6
+- Trend: **stable** (Pc ×1.0 across 2 observations)
 
-**STARLINK-1417 [P] vs STARLINK-32607 [+]: probability of collision 7.25e-02, priority HIGH (score 72.6/100).**
+**STARLINK-1417 [P] vs STARLINK-32607 [+]: probability of collision 7.25e-02, priority HIGH (score 77.3/100).**
 
 *Why it matters*: Collision probability (7.25e-02) is in the high-concern range
 
-*Trend*: Only one observation is available so far; no trend can be established yet.
+*Trend*: Probability of collision has stayed roughly stable across 2 observations.
 
 *Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
 
-*Confidence*: low (rule_based_fallback)
+*Confidence*: moderate (rule_based_fallback)
 
 *Limitations*: Collision probability (7.25e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 6. STARLINK-38022 [+] vs STARLINK-37670 [+] — HIGH (70.3/100)
+## 11. BALKAN-1 [+] vs STARLINK-36841 [+] — HIGH (71.6/100)
 
-- NORAD IDs: 100409 / 69530
-- TCA (UTC): 2027-01-04 22:07:05.682
-- Miss distance: **0.07 km**
-- Probability of collision (real, SOCRATES): **7.047e-02**
-- Priority breakdown: Pc=100.0, urgency=11.6, freshness=49.0
+- NORAD IDs: 62611 / 67960
+- TCA (UTC): 2027-01-05 08:23:25.215
+- Miss distance: **0.025 km**
+- Probability of collision (real, SOCRATES): **9.456e-02**
+- Priority breakdown: Pc=100.0, urgency=14.8, freshness=53.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-38022 [+] vs STARLINK-37670 [+]: probability of collision 7.05e-02, priority HIGH (score 70.3/100).**
+**BALKAN-1 [+] vs STARLINK-36841 [+]: probability of collision 9.46e-02, priority HIGH (score 71.6/100).**
 
-*Why it matters*: Collision probability (7.05e-02) is in the high-concern range
+*Why it matters*: Collision probability (9.46e-02) is in the high-concern range
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -128,272 +233,125 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (7.05e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (9.46e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 7. STARLINK-37805 [+] vs STARLINK-35605 [+] — HIGH (67.2/100)
+## 12. STARLINK-37693 [+] vs STARLINK-33761 [+] — HIGH (69.6/100)
 
-- NORAD IDs: 100290 / 66150
-- TCA (UTC): 2027-01-05 03:04:49.801
-- Miss distance: **0.04 km**
-- Probability of collision (real, SOCRATES): **1.949e-01**
-- Priority breakdown: Pc=100.0, urgency=4.1, freshness=40.9
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-37805 [+] vs STARLINK-35605 [+]: probability of collision 1.95e-01, priority HIGH (score 67.2/100).**
-
-*Why it matters*: Collision probability (1.95e-01) is in the high-concern range
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (1.95e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 8. SITRO-AIS 5 (KATYS) [+] vs STARLINK-31379 [+] — HIGH (66.4/100)
-
-- NORAD IDs: 57176 / 58984
-- TCA (UTC): 2027-01-05 19:38:31.823
-- Miss distance: **0.018 km**
-- Probability of collision (real, SOCRATES): **2.042e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=42.6
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**SITRO-AIS 5 (KATYS) [+] vs STARLINK-31379 [+]: probability of collision 2.04e-01, priority HIGH (score 66.4/100).**
-
-*Why it matters*: Collision probability (2.04e-01) is in the high-concern range
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (2.04e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 9. STARLINK-37999 [+] vs STARLINK-34481 [+] — HIGH (66.2/100)
-
-- NORAD IDs: 100486 / 65104
-- TCA (UTC): 2027-01-05 05:14:12.952
-- Miss distance: **0.034 km**
-- Probability of collision (real, SOCRATES): **2.408e-01**
-- Priority breakdown: Pc=100.0, urgency=0.8, freshness=39.9
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-37999 [+] vs STARLINK-34481 [+]: probability of collision 2.41e-01, priority HIGH (score 66.2/100).**
-
-*Why it matters*: Collision probability (2.41e-01) is in the high-concern range
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (2.41e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 10. STARLINK-38018 [+] vs STARLINK-34208 [+] — HIGH (65.7/100)
-
-- NORAD IDs: 100421 / 64740
-- TCA (UTC): 2027-01-05 05:05:46.493
-- Miss distance: **0.048 km**
-- Probability of collision (real, SOCRATES): **1.449e-01**
-- Priority breakdown: Pc=100.0, urgency=1.0, freshness=36.1
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-38018 [+] vs STARLINK-34208 [+]: probability of collision 1.45e-01, priority HIGH (score 65.7/100).**
-
-*Why it matters*: Collision probability (1.45e-01) is in the high-concern range
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (1.45e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 11. STARLINK-32168 [+] vs TRANSPORTER-11 OBJECT A [+] — HIGH (65.6/100)
-
-- NORAD IDs: 60335 / 60468
-- TCA (UTC): 2027-01-05 12:19:06.950
-- Miss distance: **0.041 km**
-- Probability of collision (real, SOCRATES): **6.623e-02**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=37.5
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-32168 [+] vs TRANSPORTER-11 OBJECT A [+]: probability of collision 6.62e-02, priority HIGH (score 65.6/100).**
-
-*Why it matters*: Collision probability (6.62e-02) is in the high-concern range
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (6.62e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 12. STARLINK-38187 [+] vs STARLINK-34794 [+] — HIGH (65.3/100)
-
-- NORAD IDs: 100259 / 65070
-- TCA (UTC): 2027-01-05 11:55:18.679
-- Miss distance: **0.029 km**
-- Probability of collision (real, SOCRATES): **2.937e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=35.4
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-38187 [+] vs STARLINK-34794 [+]: probability of collision 2.94e-01, priority HIGH (score 65.3/100).**
-
-*Why it matters*: Collision probability (2.94e-01) is in the high-concern range
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (2.94e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 13. STARLINK-38402 [+] vs STARLINK-5524 [+] — HIGH (65.3/100)
-
-- NORAD IDs: 100761 / 56474
-- TCA (UTC): 2027-01-06 02:19:20.617
-- Miss distance: **0.042 km**
-- Probability of collision (real, SOCRATES): **1.568e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=35.3
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-38402 [+] vs STARLINK-5524 [+]: probability of collision 1.57e-01, priority HIGH (score 65.3/100).**
-
-*Why it matters*: Collision probability (1.57e-01) is in the high-concern range
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (1.57e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 14. STARLINK-37821 [+] vs STARLINK-32299 [+] — MEDIUM (64.8/100)
-
-- NORAD IDs: 100404 / 61702
-- TCA (UTC): 2027-01-06 07:03:27.586
-- Miss distance: **0.056 km**
-- Probability of collision (real, SOCRATES): **1.143e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=32.2
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-37821 [+] vs STARLINK-32299 [+]: probability of collision 1.14e-01, priority MEDIUM (score 64.8/100).**
-
-*Why it matters*: Collision probability (1.14e-01) is in the high-concern range; Underlying tracking data is 5.1 days old — treat as less certain
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Continue monitoring and re-screen as the event approaches.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (1.14e-01) is in the high-concern range; Underlying tracking data is 5.1 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 15. STARLINK-38246 [+] vs STARLINK-34544 [+] — MEDIUM (64.2/100)
-
-- NORAD IDs: 100247 / 64865
-- TCA (UTC): 2027-01-05 21:30:56.694
-- Miss distance: **0.045 km**
-- Probability of collision (real, SOCRATES): **7.920e-02**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=27.9
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-38246 [+] vs STARLINK-34544 [+]: probability of collision 7.92e-02, priority MEDIUM (score 64.2/100).**
-
-*Why it matters*: Collision probability (7.92e-02) is in the high-concern range; Underlying tracking data is 5.3 days old — treat as less certain
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Continue monitoring and re-screen as the event approaches.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (7.92e-02) is in the high-concern range; Underlying tracking data is 5.3 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 16. STARLINK-37336 [+] vs STARLINK-3634 [+] — MEDIUM (64.0/100)
-
-- NORAD IDs: 100031 / 51798
-- TCA (UTC): 2027-01-06 02:08:11.763
-- Miss distance: **0.027 km**
-- Probability of collision (real, SOCRATES): **2.896e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=26.6
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-37336 [+] vs STARLINK-3634 [+]: probability of collision 2.90e-01, priority MEDIUM (score 64.0/100).**
-
-*Why it matters*: Collision probability (2.90e-01) is in the high-concern range; Underlying tracking data is 5.4 days old — treat as less certain
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Continue monitoring and re-screen as the event approaches.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (2.90e-01) is in the high-concern range; Underlying tracking data is 5.4 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 17. STARLINK-37756 [+] vs STARLINK-35161 [+] — MEDIUM (63.6/100)
-
-- NORAD IDs: 100047 / 65936
-- TCA (UTC): 2027-01-05 15:12:07.275
-- Miss distance: **0.056 km**
-- Probability of collision (real, SOCRATES): **1.121e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=24.1
-- Trend: **insufficient_data** (1 observation(s) so far)
-
-**STARLINK-37756 [+] vs STARLINK-35161 [+]: probability of collision 1.12e-01, priority MEDIUM (score 63.6/100).**
-
-*Why it matters*: Collision probability (1.12e-01) is in the high-concern range; Underlying tracking data is 5.6 days old — treat as less certain
-
-*Trend*: Only one observation is available so far; no trend can be established yet.
-
-*Suggested next step*: Continue monitoring and re-screen as the event approaches.
-
-*Confidence*: low (rule_based_fallback)
-
-*Limitations*: Collision probability (1.12e-01) is in the high-concern range; Underlying tracking data is 5.6 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
-
-## 18. STARLINK-37847 [+] vs STARLINK-33902 [+] — MEDIUM (62.2/100)
-
-- NORAD IDs: 100037 / 65920
-- TCA (UTC): 2027-01-06 12:56:07.641
+- NORAD IDs: 100039 / 63455
+- TCA (UTC): 2027-01-05 06:47:39.014
 - Miss distance: **0.038 km**
-- Probability of collision (real, SOCRATES): **2.038e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=14.4
+- Probability of collision (real, SOCRATES): **2.021e-01**
+- Priority breakdown: Pc=100.0, urgency=17.2, freshness=35.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37847 [+] vs STARLINK-33902 [+]: probability of collision 2.04e-01, priority MEDIUM (score 62.2/100).**
+**STARLINK-37693 [+] vs STARLINK-33761 [+]: probability of collision 2.02e-01, priority HIGH (score 69.6/100).**
 
-*Why it matters*: Collision probability (2.04e-01) is in the high-concern range; Underlying tracking data is 6.1 days old — treat as less certain
+*Why it matters*: Collision probability (2.02e-01) is in the high-concern range
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
-*Suggested next step*: Continue monitoring and re-screen as the event approaches.
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (2.04e-01) is in the high-concern range; Underlying tracking data is 6.1 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (2.02e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 19. STARLINK-38185 [+] vs STARLINK-35194 [+] — MEDIUM (62.2/100)
+## 13. STARLINK-37740 [+] vs STARLINK-36563 [+] — HIGH (69.1/100)
 
-- NORAD IDs: 100202 / 65671
-- TCA (UTC): 2027-01-06 16:44:10.775
+- NORAD IDs: 100102 / 67550
+- TCA (UTC): 2027-01-05 13:37:18.414
 - Miss distance: **0.047 km**
-- Probability of collision (real, SOCRATES): **7.317e-02**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=14.6
+- Probability of collision (real, SOCRATES): **9.388e-02**
+- Priority breakdown: Pc=100.0, urgency=6.9, freshness=49.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-38185 [+] vs STARLINK-35194 [+]: probability of collision 7.32e-02, priority MEDIUM (score 62.2/100).**
+**STARLINK-37740 [+] vs STARLINK-36563 [+]: probability of collision 9.39e-02, priority HIGH (score 69.1/100).**
 
-*Why it matters*: Collision probability (7.32e-02) is in the high-concern range; Underlying tracking data is 6.1 days old — treat as less certain
+*Why it matters*: Collision probability (9.39e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (9.39e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 14. NESS [+] vs STARLINK-35450 [+] — HIGH (66.9/100)
+
+- NORAD IDs: 58020 / 65868
+- TCA (UTC): 2027-01-05 20:30:41.525
+- Miss distance: **0.033 km**
+- Probability of collision (real, SOCRATES): **5.894e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=45.8
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**NESS [+] vs STARLINK-35450 [+]: probability of collision 5.89e-02, priority HIGH (score 66.9/100).**
+
+*Why it matters*: Collision probability (5.89e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (5.89e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 15. STARLINK-37986 [+] vs STARLINK-6046 [+] — HIGH (66.7/100)
+
+- NORAD IDs: 101206 / 56792
+- TCA (UTC): 2027-01-06 00:18:10.009
+- Miss distance: **0.036 km**
+- Probability of collision (real, SOCRATES): **1.990e-01**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=44.6
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-37986 [+] vs STARLINK-6046 [+]: probability of collision 1.99e-01, priority HIGH (score 66.7/100).**
+
+*Why it matters*: Collision probability (1.99e-01) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (1.99e-01) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 16. STARLINK-38323 [+] vs STARLINK-5970 [+] — HIGH (66.1/100)
+
+- NORAD IDs: 100518 / 56450
+- TCA (UTC): 2027-01-06 07:08:45.113
+- Miss distance: **0.071 km**
+- Probability of collision (real, SOCRATES): **6.176e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=40.6
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-38323 [+] vs STARLINK-5970 [+]: probability of collision 6.18e-02, priority HIGH (score 66.1/100).**
+
+*Why it matters*: Collision probability (6.18e-02) is in the high-concern range
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Recommend an active maneuver evaluation and re-screen against fresher tracking data.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (6.18e-02) is in the high-concern range; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 17. STARLINK-37705 [+] vs STARLINK-37112 [+] — MEDIUM (63.1/100)
+
+- NORAD IDs: 100273 / 68707
+- TCA (UTC): 2027-01-07 12:13:08.676
+- Miss distance: **0.071 km**
+- Probability of collision (real, SOCRATES): **7.302e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=20.4
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-37705 [+] vs STARLINK-37112 [+]: probability of collision 7.30e-02, priority MEDIUM (score 63.1/100).**
+
+*Why it matters*: Collision probability (7.30e-02) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -401,20 +359,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (7.32e-02) is in the high-concern range; Underlying tracking data is 6.1 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (7.30e-02) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 20. STARLINK-37764 [+] vs STARLINK-34519 [+] — MEDIUM (62.0/100)
+## 18. STARLINK-38240 [+] vs STARLINK-30303 [+] — MEDIUM (63.0/100)
 
-- NORAD IDs: 100414 / 64608
-- TCA (UTC): 2027-01-06 13:58:42.911
-- Miss distance: **0.012 km**
-- Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=13.6
+- NORAD IDs: 101241 / 57677
+- TCA (UTC): 2027-01-07 12:33:36.528
+- Miss distance: **0.075 km**
+- Probability of collision (real, SOCRATES): **5.208e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=19.7
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37764 [+] vs STARLINK-34519 [+]: probability of collision 1.00e+00, priority MEDIUM (score 62.0/100).**
+**STARLINK-38240 [+] vs STARLINK-30303 [+]: probability of collision 5.21e-02, priority MEDIUM (score 63.0/100).**
 
-*Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain
+*Why it matters*: Collision probability (5.21e-02) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -422,20 +380,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (5.21e-02) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 21. STARLINK-38178 [+] vs STARLINK-38260 [+] — MEDIUM (62.0/100)
+## 19. STARLINK-37982 [+] vs STARLINK-35280 [+] — MEDIUM (62.9/100)
 
-- NORAD IDs: 100201 / 100304
-- TCA (UTC): 2027-01-06 17:24:42.138
-- Miss distance: **0.019 km**
-- Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=13.6
+- NORAD IDs: 100285 / 66025
+- TCA (UTC): 2027-01-07 11:42:43.838
+- Miss distance: **0.047 km**
+- Probability of collision (real, SOCRATES): **1.496e-01**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=19.2
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-38178 [+] vs STARLINK-38260 [+]: probability of collision 1.00e+00, priority MEDIUM (score 62.0/100).**
+**STARLINK-37982 [+] vs STARLINK-35280 [+]: probability of collision 1.50e-01, priority MEDIUM (score 62.9/100).**
 
-*Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain
+*Why it matters*: Collision probability (1.50e-01) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -443,20 +401,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (1.50e-01) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 22. STARLINK-38405 [+] vs STARLINK-5917 [+] — MEDIUM (61.9/100)
+## 20. STARLINK-38000 [+] vs STARLINK-32033 [+] — MEDIUM (62.9/100)
 
-- NORAD IDs: 101177 / 55942
-- TCA (UTC): 2027-01-07 05:01:18.686
+- NORAD IDs: 100428 / 60144
+- TCA (UTC): 2027-01-07 13:23:40.192
 - Miss distance: **0.064 km**
-- Probability of collision (real, SOCRATES): **9.067e-02**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=12.9
+- Probability of collision (real, SOCRATES): **6.563e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=19.5
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-38405 [+] vs STARLINK-5917 [+]: probability of collision 9.07e-02, priority MEDIUM (score 61.9/100).**
+**STARLINK-38000 [+] vs STARLINK-32033 [+]: probability of collision 6.56e-02, priority MEDIUM (score 62.9/100).**
 
-*Why it matters*: Collision probability (9.07e-02) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain
+*Why it matters*: Collision probability (6.56e-02) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -464,20 +422,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (9.07e-02) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (6.56e-02) is in the high-concern range; Underlying tracking data is 5.8 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 23. STARLINK-38348 [+] vs STARLINK-5423 [+] — MEDIUM (61.8/100)
+## 21. STARLINK-38176 [+] vs STARLINK-3885 [+] — MEDIUM (62.3/100)
 
-- NORAD IDs: 100628 / 55670
-- TCA (UTC): 2027-01-06 21:46:56.164
-- Miss distance: **0.029 km**
-- Probability of collision (real, SOCRATES): **2.302e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=12.2
+- NORAD IDs: 100189 / 52463
+- TCA (UTC): 2027-01-07 14:39:14.138
+- Miss distance: **0.05 km**
+- Probability of collision (real, SOCRATES): **9.555e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=15.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-38348 [+] vs STARLINK-5423 [+]: probability of collision 2.30e-01, priority MEDIUM (score 61.8/100).**
+**STARLINK-38176 [+] vs STARLINK-3885 [+]: probability of collision 9.55e-02, priority MEDIUM (score 62.3/100).**
 
-*Why it matters*: Collision probability (2.30e-01) is in the high-concern range; Underlying tracking data is 6.3 days old — treat as less certain
+*Why it matters*: Collision probability (9.55e-02) is in the high-concern range; Underlying tracking data is 6.1 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -485,20 +443,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (2.30e-01) is in the high-concern range; Underlying tracking data is 6.3 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (9.55e-02) is in the high-concern range; Underlying tracking data is 6.1 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 24. STARLINK-38260 [+] vs STARLINK-36435 [+] — MEDIUM (61.4/100)
+## 22. STARLINK-37996 [+] vs STARLINK-37068 [+] — MEDIUM (62.0/100)
 
-- NORAD IDs: 100304 / 67568
-- TCA (UTC): 2027-01-07 01:26:20.140
-- Miss distance: **0.01 km**
-- Probability of collision (real, SOCRATES): **1.000e+00**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=9.1
+- NORAD IDs: 100410 / 68085
+- TCA (UTC): 2027-01-07 12:54:31.559
+- Miss distance: **0.061 km**
+- Probability of collision (real, SOCRATES): **9.773e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=13.3
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-38260 [+] vs STARLINK-36435 [+]: probability of collision 1.00e+00, priority MEDIUM (score 61.4/100).**
+**STARLINK-37996 [+] vs STARLINK-37068 [+]: probability of collision 9.77e-02, priority MEDIUM (score 62.0/100).**
 
-*Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.5 days old — treat as less certain
+*Why it matters*: Collision probability (9.77e-02) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -506,20 +464,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 6.5 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (9.77e-02) is in the high-concern range; Underlying tracking data is 6.2 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 25. STARLINK-37756 [+] vs STARLINK-35161 [+] — MEDIUM (61.2/100)
+## 23. STARLINK-37805 [+] vs STARLINK-35256 [+] — MEDIUM (61.7/100)
 
-- NORAD IDs: 100047 / 65936
-- TCA (UTC): 2027-01-06 14:38:50.191
-- Miss distance: **0.073 km**
-- Probability of collision (real, SOCRATES): **7.244e-02**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=7.9
+- NORAD IDs: 100290 / 66011
+- TCA (UTC): 2027-01-08 00:41:46.729
+- Miss distance: **0.038 km**
+- Probability of collision (real, SOCRATES): **2.081e-01**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=11.1
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37756 [+] vs STARLINK-35161 [+]: probability of collision 7.24e-02, priority MEDIUM (score 61.2/100).**
+**STARLINK-37805 [+] vs STARLINK-35256 [+]: probability of collision 2.08e-01, priority MEDIUM (score 61.7/100).**
 
-*Why it matters*: Collision probability (7.24e-02) is in the high-concern range; Underlying tracking data is 6.5 days old — treat as less certain
+*Why it matters*: Collision probability (2.08e-01) is in the high-concern range; Underlying tracking data is 6.3 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -527,20 +485,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (7.24e-02) is in the high-concern range; Underlying tracking data is 6.5 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (2.08e-01) is in the high-concern range; Underlying tracking data is 6.3 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 26. STARLINK-37967 [+] vs STARLINK-37535 [+] — MEDIUM (61.0/100)
+## 24. STARLINK-38038 [+] vs STARLINK-37167 [+] — MEDIUM (61.5/100)
 
-- NORAD IDs: 100479 / 69465
-- TCA (UTC): 2027-01-07 02:56:52.510
-- Miss distance: **0.029 km**
-- Probability of collision (real, SOCRATES): **2.879e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=6.7
+- NORAD IDs: 100116 / 68732
+- TCA (UTC): 2027-01-08 04:28:55.865
+- Miss distance: **0.035 km**
+- Probability of collision (real, SOCRATES): **1.370e-01**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=10.2
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37967 [+] vs STARLINK-37535 [+]: probability of collision 2.88e-01, priority MEDIUM (score 61.0/100).**
+**STARLINK-38038 [+] vs STARLINK-37167 [+]: probability of collision 1.37e-01, priority MEDIUM (score 61.5/100).**
 
-*Why it matters*: Collision probability (2.88e-01) is in the high-concern range; Underlying tracking data is 6.6 days old — treat as less certain
+*Why it matters*: Collision probability (1.37e-01) is in the high-concern range; Underlying tracking data is 6.4 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -548,20 +506,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (2.88e-01) is in the high-concern range; Underlying tracking data is 6.6 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (1.37e-01) is in the high-concern range; Underlying tracking data is 6.4 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 27. STARLINK-37756 [+] vs STARLINK-35161 [+] — MEDIUM (61.0/100)
+## 25. STARLINK-38119 [+] vs STARLINK-38504 [+] — MEDIUM (61.1/100)
 
-- NORAD IDs: 100047 / 65936
-- TCA (UTC): 2027-01-06 16:12:36.969
-- Miss distance: **0.057 km**
-- Probability of collision (real, SOCRATES): **1.102e-01**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=6.8
+- NORAD IDs: 100009 / 101200
+- TCA (UTC): 2027-01-07 01:36:35.375
+- Miss distance: **0.064 km**
+- Probability of collision (real, SOCRATES): **6.516e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=7.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37756 [+] vs STARLINK-35161 [+]: probability of collision 1.10e-01, priority MEDIUM (score 61.0/100).**
+**STARLINK-38119 [+] vs STARLINK-38504 [+]: probability of collision 6.52e-02, priority MEDIUM (score 61.1/100).**
 
-*Why it matters*: Collision probability (1.10e-01) is in the high-concern range; Underlying tracking data is 6.6 days old — treat as less certain
+*Why it matters*: Collision probability (6.52e-02) is in the high-concern range; Underlying tracking data is 6.6 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -569,20 +527,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (1.10e-01) is in the high-concern range; Underlying tracking data is 6.6 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (6.52e-02) is in the high-concern range; Underlying tracking data is 6.6 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 28. STARLINK-35142 [+] vs BANDWAGON-4 OBJECT Q [+] — MEDIUM (60.4/100)
+## 26. STARLINK-37808 [+] vs STARLINK-35806 [+] — MEDIUM (60.2/100)
 
-- NORAD IDs: 65434 / 66307
-- TCA (UTC): 2027-01-07 04:17:50.636
-- Miss distance: **0.028 km**
-- Probability of collision (real, SOCRATES): **8.487e-02**
-- Priority breakdown: Pc=100.0, urgency=0.0, freshness=2.8
+- NORAD IDs: 100045 / 66363
+- TCA (UTC): 2027-01-08 16:57:26.459
+- Miss distance: **0.081 km**
+- Probability of collision (real, SOCRATES): **5.808e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=1.4
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-35142 [+] vs BANDWAGON-4 OBJECT Q [+]: probability of collision 8.49e-02, priority MEDIUM (score 60.4/100).**
+**STARLINK-37808 [+] vs STARLINK-35806 [+]: probability of collision 5.81e-02, priority MEDIUM (score 60.2/100).**
 
-*Why it matters*: Collision probability (8.49e-02) is in the high-concern range; Underlying tracking data is 6.8 days old — treat as less certain
+*Why it matters*: Collision probability (5.81e-02) is in the high-concern range; Underlying tracking data is 6.9 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -590,20 +548,41 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (8.49e-02) is in the high-concern range; Underlying tracking data is 6.8 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (5.81e-02) is in the high-concern range; Underlying tracking data is 6.9 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 29. STARLINK-37920 [+] vs STARLINK-34273 [+] — MEDIUM (60.0/100)
+## 27. STARLINK-37917 [+] vs STARLINK-33799 [+] — MEDIUM (60.1/100)
 
-- NORAD IDs: 100489 / 64905
-- TCA (UTC): 2027-01-07 15:55:57.423
-- Miss distance: **0.02 km**
-- Probability of collision (real, SOCRATES): **1.000e+00**
+- NORAD IDs: 100034 / 63447
+- TCA (UTC): 2027-01-08 21:00:14.373
+- Miss distance: **0.048 km**
+- Probability of collision (real, SOCRATES): **1.438e-01**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=0.7
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-37917 [+] vs STARLINK-33799 [+]: probability of collision 1.44e-01, priority MEDIUM (score 60.1/100).**
+
+*Why it matters*: Collision probability (1.44e-01) is in the high-concern range; Underlying tracking data is 7.0 days old — treat as less certain
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Continue monitoring and re-screen as the event approaches.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (1.44e-01) is in the high-concern range; Underlying tracking data is 7.0 days old — treat as less certain; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 28. STARLINK-5382 [+] vs SITRO-AIS-65 [+] — MEDIUM (60.0/100)
+
+- NORAD IDs: 54820 / 67266
+- TCA (UTC): 2027-01-08 19:29:51.479
+- Miss distance: **0.026 km**
+- Probability of collision (real, SOCRATES): **1.035e-01**
 - Priority breakdown: Pc=100.0, urgency=0.0, freshness=0.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-37920 [+] vs STARLINK-34273 [+]: probability of collision 1.00e+00, priority MEDIUM (score 60.0/100).**
+**STARLINK-5382 [+] vs SITRO-AIS-65 [+]: probability of collision 1.03e-01, priority MEDIUM (score 60.0/100).**
 
-*Why it matters*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 7.2 days old — treat as less certain
+*Why it matters*: Collision probability (1.03e-01) is in the high-concern range; Underlying tracking data is 7.7 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -611,20 +590,20 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (1.00e+00) is in the high-concern range; Underlying tracking data is 7.2 days old — treat as less certain; Underlying tracking data is more than 7 days old.; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (1.03e-01) is in the high-concern range; Underlying tracking data is 7.7 days old — treat as less certain; Underlying tracking data is more than 7 days old.; Fewer than 3 observations available — trend estimate is preliminary.
 
-## 30. STARLINK-38296 [+] vs STARLINK-36632 [+] — MEDIUM (60.0/100)
+## 29. STARLINK-37681 [+] vs STARLINK-34639 [+] — MEDIUM (60.0/100)
 
-- NORAD IDs: 100376 / 67581
-- TCA (UTC): 2027-01-07 23:07:00.671
-- Miss distance: **0.043 km**
-- Probability of collision (real, SOCRATES): **9.359e-02**
+- NORAD IDs: 100425 / 64767
+- TCA (UTC): 2027-01-08 17:34:42.247
+- Miss distance: **0.06 km**
+- Probability of collision (real, SOCRATES): **8.663e-02**
 - Priority breakdown: Pc=100.0, urgency=0.0, freshness=0.0
 - Trend: **insufficient_data** (1 observation(s) so far)
 
-**STARLINK-38296 [+] vs STARLINK-36632 [+]: probability of collision 9.36e-02, priority MEDIUM (score 60.0/100).**
+**STARLINK-37681 [+] vs STARLINK-34639 [+]: probability of collision 8.66e-02, priority MEDIUM (score 60.0/100).**
 
-*Why it matters*: Collision probability (9.36e-02) is in the high-concern range; Underlying tracking data is 7.4 days old — treat as less certain
+*Why it matters*: Collision probability (8.66e-02) is in the high-concern range; Underlying tracking data is 8.2 days old — treat as less certain
 
 *Trend*: Only one observation is available so far; no trend can be established yet.
 
@@ -632,4 +611,25 @@
 
 *Confidence*: low (rule_based_fallback)
 
-*Limitations*: Collision probability (9.36e-02) is in the high-concern range; Underlying tracking data is 7.4 days old — treat as less certain; Underlying tracking data is more than 7 days old.; Fewer than 3 observations available — trend estimate is preliminary.
+*Limitations*: Collision probability (8.66e-02) is in the high-concern range; Underlying tracking data is 8.2 days old — treat as less certain; Underlying tracking data is more than 7 days old.; Fewer than 3 observations available — trend estimate is preliminary.
+
+## 30. STARLINK-37874 [+] vs STARLINK-34895 [+] — MEDIUM (60.0/100)
+
+- NORAD IDs: 100300 / 65349
+- TCA (UTC): 2027-01-07 23:03:32.053
+- Miss distance: **0.061 km**
+- Probability of collision (real, SOCRATES): **8.114e-02**
+- Priority breakdown: Pc=100.0, urgency=0.0, freshness=0.0
+- Trend: **insufficient_data** (1 observation(s) so far)
+
+**STARLINK-37874 [+] vs STARLINK-34895 [+]: probability of collision 8.11e-02, priority MEDIUM (score 60.0/100).**
+
+*Why it matters*: Collision probability (8.11e-02) is in the high-concern range; Underlying tracking data is 7.2 days old — treat as less certain
+
+*Trend*: Only one observation is available so far; no trend can be established yet.
+
+*Suggested next step*: Continue monitoring and re-screen as the event approaches.
+
+*Confidence*: low (rule_based_fallback)
+
+*Limitations*: Collision probability (8.11e-02) is in the high-concern range; Underlying tracking data is 7.2 days old — treat as less certain; Underlying tracking data is more than 7 days old.; Fewer than 3 observations available — trend estimate is preliminary.
